@@ -1,0 +1,142 @@
+[
+    {
+        "ProdottoID": 1,
+        "Nome": "Prodotto_1",
+        "Categoria": "Elettronica",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 414.33
+    },
+    {
+        "ProdottoID": 2,
+        "Nome": "Prodotto_2",
+        "Categoria": "Elettronica",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 358.0
+    },
+    {
+        "ProdottoID": 3,
+        "Nome": "Prodotto_3",
+        "Categoria": "Casa",
+        "Fornitore": "Fornitore B",
+        "Prezzo": 347.0
+    },
+    {
+        "ProdottoID": 4,
+        "Nome": "Prodotto_4",
+        "Categoria": "Elettronica",
+        "Fornitore": "Fornitore A",
+        "Prezzo": 54.21
+    },
+    {
+        "ProdottoID": 5,
+        "Nome": "Prodotto_5",
+        "Categoria": "Sport",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 122.82
+    },
+    {
+        "ProdottoID": 6,
+        "Nome": "Prodotto_6",
+        "Categoria": "Abbigliamento",
+        "Fornitore": "Fornitore B",
+        "Prezzo": 240.46
+    },
+    {
+        "ProdottoID": 7,
+        "Nome": "Prodotto_7",
+        "Categoria": "Sport",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 411.56
+    },
+    {
+        "ProdottoID": 8,
+        "Nome": "Prodotto_8",
+        "Categoria": "Casa",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 437.47
+    },
+    {
+        "ProdottoID": 9,
+        "Nome": "Prodotto_9",
+        "Categoria": "Elettronica",
+        "Fornitore": "Fornitore A",
+        "Prezzo": 305.73
+    },
+    {
+        "ProdottoID": 10,
+        "Nome": "Prodotto_10",
+        "Categoria": "Casa",
+        "Fornitore": "Fornitore A",
+        "Prezzo": 181.54
+    },
+    {
+        "ProdottoID": 11,
+        "Nome": "Prodotto_11",
+        "Categoria": "Abbigliamento",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 324.3
+    },
+    {
+        "ProdottoID": 12,
+        "Nome": "Prodotto_12",
+        "Categoria": "Abbigliamento",
+        "Fornitore": "Fornitore B",
+        "Prezzo": 212.71
+    },
+    {
+        "ProdottoID": 13,
+        "Nome": "Prodotto_13",
+        "Categoria": "Sport",
+        "Fornitore": "Fornitore B",
+        "Prezzo": 284.87
+    },
+    {
+        "ProdottoID": 14,
+        "Nome": "Prodotto_14",
+        "Categoria": "Abbigliamento",
+        "Fornitore": "Fornitore A",
+        "Prezzo": 479.49
+    },
+    {
+        "ProdottoID": 15,
+        "Nome": "Prodotto_15",
+        "Categoria": "Abbigliamento",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 397.57
+    },
+    {
+        "ProdottoID": 16,
+        "Nome": "Prodotto_16",
+        "Categoria": "Elettronica",
+        "Fornitore": "Fornitore B",
+        "Prezzo": 442.92
+    },
+    {
+        "ProdottoID": 17,
+        "Nome": "Prodotto_17",
+        "Categoria": "Elettronica",
+        "Fornitore": "Fornitore A",
+        "Prezzo": 91.46
+    },
+    {
+        "ProdottoID": 18,
+        "Nome": "Prodotto_18",
+        "Categoria": "Sport",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 313.57
+    },
+    {
+        "ProdottoID": 19,
+        "Nome": "Prodotto_19",
+        "Categoria": "Elettronica",
+        "Fornitore": "Fornitore C",
+        "Prezzo": 213.58
+    },
+    {
+        "ProdottoID": 20,
+        "Nome": "Prodotto_20",
+        "Categoria": "Sport",
+        "Fornitore": "Fornitore A",
+        "Prezzo": 178.33
+    }
+]

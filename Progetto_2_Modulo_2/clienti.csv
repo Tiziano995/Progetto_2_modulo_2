@@ -1,0 +1,5001 @@
+ClienteID,Regione,Segmento
+1,Isole,Home Office
+2,Centro,Corporate
+3,Centro,Corporate
+4,Centro,Corporate
+5,Sud,Home Office
+6,Isole,Home Office
+7,Nord,Corporate
+8,Isole,Corporate
+9,Isole,Home Office
+10,Nord,Corporate
+11,Centro,Consumer
+12,Sud,Corporate
+13,Centro,Corporate
+14,Isole,Home Office
+15,Sud,Home Office
+16,Sud,Consumer
+17,Nord,Home Office
+18,Sud,Home Office
+19,Isole,Corporate
+20,Centro,Consumer
+21,Isole,Corporate
+22,Nord,Corporate
+23,Sud,Home Office
+24,Nord,Corporate
+25,Centro,Corporate
+26,Isole,Corporate
+27,Centro,Home Office
+28,Isole,Corporate
+29,Nord,Home Office
+30,Sud,Corporate
+31,Sud,Consumer
+32,Isole,Home Office
+33,Isole,Home Office
+34,Sud,Consumer
+35,Isole,Home Office
+36,Sud,Corporate
+37,Sud,Corporate
+38,Isole,Corporate
+39,Isole,Consumer
+40,Nord,Consumer
+41,Nord,Consumer
+42,Isole,Home Office
+43,Nord,Corporate
+44,Sud,Consumer
+45,Isole,Corporate
+46,Isole,Home Office
+47,Sud,Home Office
+48,Sud,Consumer
+49,Sud,Home Office
+50,Centro,Home Office
+51,Isole,Consumer
+52,Isole,Consumer
+53,Nord,Corporate
+54,Sud,Consumer
+55,Sud,Home Office
+56,Sud,Corporate
+57,Isole,Consumer
+58,Isole,Home Office
+59,Nord,Home Office
+60,Isole,Home Office
+61,Isole,Consumer
+62,Sud,Consumer
+63,Isole,Consumer
+64,Isole,Home Office
+65,Sud,Home Office
+66,Sud,Corporate
+67,Isole,Consumer
+68,Sud,Home Office
+69,Isole,Consumer
+70,Centro,Home Office
+71,Nord,Home Office
+72,Sud,Consumer
+73,Centro,Home Office
+74,Centro,Corporate
+75,Nord,Home Office
+76,Sud,Consumer
+77,Centro,Consumer
+78,Centro,Consumer
+79,Nord,Consumer
+80,Sud,Home Office
+81,Centro,Consumer
+82,Sud,Corporate
+83,Sud,Consumer
+84,Isole,Corporate
+85,Nord,Consumer
+86,Sud,Home Office
+87,Nord,Consumer
+88,Centro,Home Office
+89,Centro,Corporate
+90,Sud,Consumer
+91,Sud,Corporate
+92,Sud,Corporate
+93,Centro,Corporate
+94,Centro,Consumer
+95,Sud,Corporate
+96,Nord,Consumer
+97,Isole,Consumer
+98,Centro,Home Office
+99,Nord,Corporate
+100,Nord,Consumer
+101,Sud,Home Office
+102,Sud,Corporate
+103,Isole,Corporate
+104,Sud,Corporate
+105,Isole,Consumer
+106,Sud,Corporate
+107,Isole,Consumer
+108,Sud,Home Office
+109,Nord,Consumer
+110,Centro,Consumer
+111,Centro,Consumer
+112,Centro,Corporate
+113,Isole,Consumer
+114,Nord,Corporate
+115,Isole,Consumer
+116,Sud,Consumer
+117,Nord,Home Office
+118,Sud,Home Office
+119,Sud,Home Office
+120,Centro,Corporate
+121,Centro,Home Office
+122,Isole,Home Office
+123,Sud,Corporate
+124,Nord,Corporate
+125,Nord,Consumer
+126,Nord,Home Office
+127,Isole,Consumer
+128,Sud,Home Office
+129,Nord,Corporate
+130,Sud,Home Office
+131,Sud,Home Office
+132,Nord,Corporate
+133,Sud,Home Office
+134,Sud,Consumer
+135,Sud,Consumer
+136,Centro,Consumer
+137,Isole,Corporate
+138,Nord,Home Office
+139,Sud,Consumer
+140,Centro,Corporate
+141,Sud,Corporate
+142,Nord,Consumer
+143,Nord,Home Office
+144,Nord,Consumer
+145,Centro,Consumer
+146,Nord,Consumer
+147,Sud,Corporate
+148,Isole,Consumer
+149,Nord,Corporate
+150,Nord,Home Office
+151,Isole,Corporate
+152,Isole,Corporate
+153,Nord,Home Office
+154,Isole,Corporate
+155,Nord,Home Office
+156,Centro,Home Office
+157,Nord,Consumer
+158,Sud,Corporate
+159,Isole,Home Office
+160,Sud,Home Office
+161,Sud,Home Office
+162,Centro,Corporate
+163,Isole,Home Office
+164,Isole,Consumer
+165,Centro,Consumer
+166,Centro,Corporate
+167,Isole,Consumer
+168,Centro,Home Office
+169,Centro,Corporate
+170,Centro,Consumer
+171,Sud,Consumer
+172,Isole,Corporate
+173,Centro,Home Office
+174,Sud,Home Office
+175,Nord,Home Office
+176,Isole,Corporate
+177,Sud,Home Office
+178,Sud,Home Office
+179,Sud,Home Office
+180,Sud,Home Office
+181,Isole,Corporate
+182,Nord,Consumer
+183,Isole,Consumer
+184,Centro,Consumer
+185,Sud,Corporate
+186,Isole,Consumer
+187,Nord,Consumer
+188,Nord,Consumer
+189,Sud,Consumer
+190,Isole,Consumer
+191,Centro,Corporate
+192,Centro,Home Office
+193,Centro,Home Office
+194,Nord,Corporate
+195,Nord,Home Office
+196,Nord,Consumer
+197,Isole,Consumer
+198,Centro,Home Office
+199,Centro,Home Office
+200,Isole,Consumer
+201,Isole,Consumer
+202,Nord,Corporate
+203,Nord,Home Office
+204,Nord,Home Office
+205,Centro,Home Office
+206,Nord,Consumer
+207,Nord,Home Office
+208,Sud,Home Office
+209,Nord,Home Office
+210,Nord,Home Office
+211,Sud,Home Office
+212,Nord,Consumer
+213,Nord,Home Office
+214,Centro,Consumer
+215,Nord,Consumer
+216,Isole,Corporate
+217,Nord,Corporate
+218,Centro,Consumer
+219,Centro,Consumer
+220,Centro,Corporate
+221,Sud,Consumer
+222,Sud,Corporate
+223,Centro,Corporate
+224,Nord,Home Office
+225,Nord,Home Office
+226,Isole,Home Office
+227,Sud,Consumer
+228,Centro,Corporate
+229,Nord,Consumer
+230,Nord,Corporate
+231,Isole,Corporate
+232,Nord,Home Office
+233,Centro,Corporate
+234,Nord,Home Office
+235,Nord,Corporate
+236,Nord,Home Office
+237,Centro,Home Office
+238,Isole,Consumer
+239,Nord,Consumer
+240,Centro,Consumer
+241,Isole,Consumer
+242,Nord,Home Office
+243,Nord,Home Office
+244,Isole,Consumer
+245,Nord,Consumer
+246,Nord,Consumer
+247,Nord,Corporate
+248,Isole,Consumer
+249,Sud,Consumer
+250,Nord,Corporate
+251,Centro,Consumer
+252,Nord,Home Office
+253,Isole,Consumer
+254,Nord,Corporate
+255,Centro,Consumer
+256,Nord,Corporate
+257,Isole,Home Office
+258,Centro,Home Office
+259,Sud,Home Office
+260,Isole,Consumer
+261,Sud,Consumer
+262,Nord,Corporate
+263,Nord,Consumer
+264,Nord,Consumer
+265,Centro,Consumer
+266,Isole,Corporate
+267,Centro,Corporate
+268,Isole,Home Office
+269,Sud,Home Office
+270,Nord,Home Office
+271,Sud,Home Office
+272,Sud,Consumer
+273,Nord,Home Office
+274,Nord,Consumer
+275,Isole,Corporate
+276,Sud,Corporate
+277,Sud,Corporate
+278,Sud,Home Office
+279,Isole,Home Office
+280,Centro,Home Office
+281,Sud,Home Office
+282,Isole,Consumer
+283,Centro,Corporate
+284,Sud,Consumer
+285,Centro,Consumer
+286,Isole,Corporate
+287,Nord,Corporate
+288,Sud,Corporate
+289,Nord,Corporate
+290,Isole,Consumer
+291,Sud,Home Office
+292,Sud,Consumer
+293,Centro,Home Office
+294,Isole,Consumer
+295,Centro,Home Office
+296,Isole,Home Office
+297,Centro,Consumer
+298,Nord,Home Office
+299,Isole,Home Office
+300,Sud,Home Office
+301,Isole,Consumer
+302,Isole,Corporate
+303,Nord,Consumer
+304,Isole,Home Office
+305,Nord,Corporate
+306,Nord,Home Office
+307,Isole,Home Office
+308,Sud,Consumer
+309,Isole,Consumer
+310,Sud,Corporate
+311,Sud,Consumer
+312,Sud,Home Office
+313,Sud,Consumer
+314,Isole,Consumer
+315,Isole,Corporate
+316,Sud,Consumer
+317,Isole,Home Office
+318,Centro,Corporate
+319,Isole,Corporate
+320,Isole,Corporate
+321,Sud,Corporate
+322,Sud,Home Office
+323,Centro,Corporate
+324,Isole,Consumer
+325,Sud,Home Office
+326,Centro,Home Office
+327,Nord,Home Office
+328,Sud,Consumer
+329,Nord,Home Office
+330,Sud,Consumer
+331,Centro,Home Office
+332,Centro,Corporate
+333,Isole,Consumer
+334,Sud,Corporate
+335,Nord,Consumer
+336,Centro,Consumer
+337,Sud,Consumer
+338,Nord,Corporate
+339,Centro,Corporate
+340,Sud,Home Office
+341,Nord,Home Office
+342,Isole,Home Office
+343,Isole,Home Office
+344,Nord,Corporate
+345,Centro,Home Office
+346,Centro,Consumer
+347,Nord,Home Office
+348,Isole,Home Office
+349,Isole,Home Office
+350,Centro,Consumer
+351,Sud,Consumer
+352,Isole,Consumer
+353,Sud,Consumer
+354,Nord,Corporate
+355,Nord,Home Office
+356,Isole,Home Office
+357,Nord,Home Office
+358,Nord,Home Office
+359,Nord,Home Office
+360,Isole,Corporate
+361,Centro,Home Office
+362,Centro,Home Office
+363,Sud,Home Office
+364,Sud,Consumer
+365,Isole,Consumer
+366,Sud,Consumer
+367,Isole,Home Office
+368,Sud,Corporate
+369,Isole,Consumer
+370,Nord,Consumer
+371,Nord,Corporate
+372,Isole,Consumer
+373,Centro,Consumer
+374,Centro,Corporate
+375,Centro,Corporate
+376,Nord,Consumer
+377,Centro,Home Office
+378,Isole,Home Office
+379,Nord,Consumer
+380,Centro,Corporate
+381,Centro,Corporate
+382,Isole,Home Office
+383,Centro,Home Office
+384,Isole,Home Office
+385,Centro,Home Office
+386,Isole,Consumer
+387,Centro,Consumer
+388,Centro,Home Office
+389,Centro,Corporate
+390,Nord,Consumer
+391,Isole,Home Office
+392,Centro,Corporate
+393,Nord,Home Office
+394,Centro,Corporate
+395,Isole,Home Office
+396,Isole,Consumer
+397,Isole,Corporate
+398,Centro,Consumer
+399,Isole,Corporate
+400,Isole,Corporate
+401,Nord,Home Office
+402,Nord,Corporate
+403,Isole,Corporate
+404,Centro,Home Office
+405,Centro,Consumer
+406,Isole,Home Office
+407,Nord,Home Office
+408,Isole,Corporate
+409,Isole,Corporate
+410,Sud,Consumer
+411,Centro,Corporate
+412,Nord,Corporate
+413,Centro,Consumer
+414,Nord,Consumer
+415,Isole,Corporate
+416,Isole,Home Office
+417,Isole,Corporate
+418,Nord,Corporate
+419,Sud,Home Office
+420,Centro,Corporate
+421,Isole,Home Office
+422,Centro,Home Office
+423,Nord,Consumer
+424,Sud,Consumer
+425,Nord,Corporate
+426,Nord,Consumer
+427,Isole,Home Office
+428,Sud,Home Office
+429,Nord,Consumer
+430,Centro,Home Office
+431,Sud,Corporate
+432,Centro,Home Office
+433,Nord,Consumer
+434,Sud,Corporate
+435,Isole,Home Office
+436,Isole,Consumer
+437,Isole,Corporate
+438,Isole,Corporate
+439,Sud,Home Office
+440,Centro,Consumer
+441,Centro,Consumer
+442,Centro,Home Office
+443,Centro,Corporate
+444,Sud,Corporate
+445,Sud,Home Office
+446,Sud,Corporate
+447,Centro,Home Office
+448,Isole,Corporate
+449,Sud,Corporate
+450,Centro,Corporate
+451,Nord,Corporate
+452,Isole,Consumer
+453,Nord,Consumer
+454,Sud,Corporate
+455,Centro,Corporate
+456,Centro,Corporate
+457,Sud,Home Office
+458,Isole,Corporate
+459,Isole,Consumer
+460,Centro,Home Office
+461,Centro,Home Office
+462,Isole,Consumer
+463,Nord,Consumer
+464,Nord,Corporate
+465,Isole,Home Office
+466,Sud,Consumer
+467,Nord,Corporate
+468,Sud,Corporate
+469,Sud,Home Office
+470,Centro,Consumer
+471,Isole,Consumer
+472,Centro,Consumer
+473,Isole,Corporate
+474,Centro,Corporate
+475,Centro,Corporate
+476,Sud,Consumer
+477,Centro,Home Office
+478,Centro,Consumer
+479,Nord,Corporate
+480,Isole,Consumer
+481,Isole,Corporate
+482,Nord,Consumer
+483,Centro,Home Office
+484,Centro,Corporate
+485,Sud,Home Office
+486,Sud,Consumer
+487,Nord,Consumer
+488,Nord,Corporate
+489,Nord,Consumer
+490,Isole,Corporate
+491,Nord,Home Office
+492,Centro,Corporate
+493,Centro,Consumer
+494,Centro,Consumer
+495,Sud,Home Office
+496,Centro,Consumer
+497,Nord,Consumer
+498,Nord,Home Office
+499,Nord,Home Office
+500,Nord,Home Office
+501,Nord,Corporate
+502,Sud,Consumer
+503,Sud,Consumer
+504,Centro,Consumer
+505,Centro,Consumer
+506,Sud,Home Office
+507,Centro,Corporate
+508,Nord,Home Office
+509,Sud,Consumer
+510,Isole,Home Office
+511,Centro,Consumer
+512,Centro,Corporate
+513,Isole,Corporate
+514,Nord,Home Office
+515,Isole,Home Office
+516,Nord,Consumer
+517,Centro,Home Office
+518,Isole,Home Office
+519,Isole,Consumer
+520,Isole,Corporate
+521,Centro,Consumer
+522,Sud,Home Office
+523,Sud,Home Office
+524,Nord,Home Office
+525,Isole,Corporate
+526,Sud,Consumer
+527,Centro,Corporate
+528,Centro,Home Office
+529,Nord,Consumer
+530,Sud,Corporate
+531,Isole,Home Office
+532,Sud,Consumer
+533,Nord,Home Office
+534,Sud,Home Office
+535,Sud,Corporate
+536,Sud,Consumer
+537,Sud,Consumer
+538,Sud,Consumer
+539,Nord,Home Office
+540,Centro,Consumer
+541,Isole,Home Office
+542,Nord,Corporate
+543,Sud,Consumer
+544,Sud,Consumer
+545,Isole,Consumer
+546,Centro,Home Office
+547,Centro,Consumer
+548,Centro,Consumer
+549,Isole,Corporate
+550,Sud,Home Office
+551,Sud,Home Office
+552,Isole,Corporate
+553,Isole,Corporate
+554,Isole,Home Office
+555,Centro,Corporate
+556,Centro,Corporate
+557,Sud,Consumer
+558,Sud,Home Office
+559,Centro,Corporate
+560,Isole,Consumer
+561,Isole,Corporate
+562,Sud,Corporate
+563,Nord,Consumer
+564,Nord,Home Office
+565,Isole,Home Office
+566,Sud,Corporate
+567,Sud,Corporate
+568,Isole,Consumer
+569,Nord,Home Office
+570,Isole,Corporate
+571,Nord,Home Office
+572,Nord,Corporate
+573,Isole,Home Office
+574,Nord,Consumer
+575,Isole,Corporate
+576,Isole,Consumer
+577,Isole,Corporate
+578,Centro,Corporate
+579,Sud,Corporate
+580,Centro,Consumer
+581,Centro,Consumer
+582,Sud,Consumer
+583,Centro,Home Office
+584,Sud,Corporate
+585,Isole,Consumer
+586,Sud,Consumer
+587,Centro,Corporate
+588,Centro,Corporate
+589,Nord,Corporate
+590,Centro,Corporate
+591,Sud,Consumer
+592,Centro,Home Office
+593,Nord,Consumer
+594,Centro,Home Office
+595,Nord,Home Office
+596,Centro,Corporate
+597,Nord,Corporate
+598,Isole,Consumer
+599,Centro,Home Office
+600,Centro,Corporate
+601,Isole,Corporate
+602,Sud,Home Office
+603,Sud,Home Office
+604,Sud,Consumer
+605,Nord,Corporate
+606,Isole,Consumer
+607,Isole,Consumer
+608,Nord,Corporate
+609,Nord,Home Office
+610,Sud,Consumer
+611,Centro,Consumer
+612,Isole,Corporate
+613,Nord,Consumer
+614,Nord,Corporate
+615,Sud,Home Office
+616,Isole,Consumer
+617,Nord,Corporate
+618,Nord,Home Office
+619,Sud,Corporate
+620,Centro,Home Office
+621,Nord,Consumer
+622,Sud,Consumer
+623,Nord,Home Office
+624,Isole,Home Office
+625,Nord,Consumer
+626,Nord,Home Office
+627,Sud,Home Office
+628,Sud,Home Office
+629,Nord,Corporate
+630,Sud,Home Office
+631,Isole,Consumer
+632,Centro,Consumer
+633,Nord,Consumer
+634,Sud,Corporate
+635,Isole,Corporate
+636,Centro,Consumer
+637,Centro,Corporate
+638,Centro,Consumer
+639,Nord,Home Office
+640,Centro,Consumer
+641,Sud,Home Office
+642,Nord,Corporate
+643,Isole,Home Office
+644,Sud,Corporate
+645,Centro,Home Office
+646,Sud,Home Office
+647,Sud,Corporate
+648,Sud,Home Office
+649,Nord,Corporate
+650,Isole,Home Office
+651,Centro,Corporate
+652,Sud,Corporate
+653,Sud,Home Office
+654,Nord,Home Office
+655,Sud,Consumer
+656,Centro,Home Office
+657,Centro,Home Office
+658,Sud,Home Office
+659,Centro,Home Office
+660,Centro,Corporate
+661,Sud,Consumer
+662,Centro,Home Office
+663,Isole,Consumer
+664,Centro,Home Office
+665,Centro,Home Office
+666,Centro,Corporate
+667,Nord,Corporate
+668,Isole,Home Office
+669,Isole,Home Office
+670,Isole,Consumer
+671,Isole,Consumer
+672,Isole,Home Office
+673,Nord,Home Office
+674,Sud,Corporate
+675,Sud,Consumer
+676,Nord,Corporate
+677,Nord,Corporate
+678,Sud,Corporate
+679,Nord,Consumer
+680,Centro,Consumer
+681,Nord,Consumer
+682,Sud,Consumer
+683,Isole,Consumer
+684,Nord,Home Office
+685,Sud,Corporate
+686,Centro,Home Office
+687,Nord,Consumer
+688,Nord,Consumer
+689,Nord,Corporate
+690,Isole,Consumer
+691,Centro,Corporate
+692,Sud,Corporate
+693,Isole,Home Office
+694,Centro,Consumer
+695,Centro,Consumer
+696,Sud,Corporate
+697,Nord,Corporate
+698,Sud,Home Office
+699,Centro,Corporate
+700,Nord,Consumer
+701,Isole,Home Office
+702,Sud,Home Office
+703,Sud,Consumer
+704,Sud,Consumer
+705,Centro,Corporate
+706,Isole,Home Office
+707,Sud,Home Office
+708,Isole,Home Office
+709,Nord,Consumer
+710,Isole,Consumer
+711,Nord,Corporate
+712,Isole,Home Office
+713,Centro,Consumer
+714,Sud,Corporate
+715,Isole,Home Office
+716,Nord,Home Office
+717,Isole,Consumer
+718,Nord,Consumer
+719,Nord,Consumer
+720,Nord,Home Office
+721,Nord,Consumer
+722,Nord,Corporate
+723,Centro,Corporate
+724,Nord,Home Office
+725,Sud,Home Office
+726,Isole,Corporate
+727,Isole,Home Office
+728,Centro,Home Office
+729,Isole,Consumer
+730,Centro,Consumer
+731,Nord,Home Office
+732,Isole,Home Office
+733,Isole,Corporate
+734,Nord,Home Office
+735,Nord,Home Office
+736,Isole,Corporate
+737,Centro,Corporate
+738,Centro,Consumer
+739,Sud,Home Office
+740,Sud,Consumer
+741,Centro,Corporate
+742,Isole,Home Office
+743,Sud,Corporate
+744,Centro,Home Office
+745,Sud,Consumer
+746,Isole,Consumer
+747,Centro,Consumer
+748,Nord,Consumer
+749,Isole,Home Office
+750,Isole,Home Office
+751,Nord,Home Office
+752,Isole,Consumer
+753,Centro,Home Office
+754,Nord,Corporate
+755,Sud,Corporate
+756,Centro,Corporate
+757,Nord,Consumer
+758,Centro,Consumer
+759,Centro,Corporate
+760,Nord,Consumer
+761,Centro,Home Office
+762,Nord,Home Office
+763,Nord,Consumer
+764,Sud,Home Office
+765,Sud,Corporate
+766,Isole,Home Office
+767,Nord,Home Office
+768,Isole,Consumer
+769,Isole,Home Office
+770,Isole,Home Office
+771,Sud,Corporate
+772,Centro,Corporate
+773,Nord,Consumer
+774,Isole,Home Office
+775,Sud,Consumer
+776,Isole,Home Office
+777,Centro,Home Office
+778,Nord,Consumer
+779,Centro,Home Office
+780,Centro,Home Office
+781,Isole,Home Office
+782,Nord,Corporate
+783,Sud,Corporate
+784,Centro,Corporate
+785,Isole,Consumer
+786,Centro,Consumer
+787,Sud,Consumer
+788,Centro,Consumer
+789,Centro,Corporate
+790,Isole,Corporate
+791,Sud,Consumer
+792,Centro,Home Office
+793,Sud,Corporate
+794,Nord,Corporate
+795,Sud,Corporate
+796,Centro,Corporate
+797,Isole,Corporate
+798,Nord,Consumer
+799,Sud,Home Office
+800,Nord,Home Office
+801,Centro,Consumer
+802,Centro,Home Office
+803,Centro,Consumer
+804,Isole,Home Office
+805,Centro,Corporate
+806,Isole,Corporate
+807,Isole,Consumer
+808,Sud,Corporate
+809,Centro,Corporate
+810,Centro,Home Office
+811,Isole,Consumer
+812,Isole,Consumer
+813,Isole,Consumer
+814,Sud,Corporate
+815,Nord,Home Office
+816,Sud,Home Office
+817,Centro,Consumer
+818,Nord,Home Office
+819,Nord,Consumer
+820,Isole,Consumer
+821,Isole,Corporate
+822,Centro,Corporate
+823,Isole,Home Office
+824,Nord,Home Office
+825,Isole,Home Office
+826,Nord,Consumer
+827,Centro,Consumer
+828,Isole,Consumer
+829,Isole,Consumer
+830,Centro,Corporate
+831,Sud,Consumer
+832,Centro,Consumer
+833,Isole,Consumer
+834,Centro,Corporate
+835,Nord,Home Office
+836,Sud,Home Office
+837,Isole,Home Office
+838,Isole,Corporate
+839,Sud,Consumer
+840,Centro,Corporate
+841,Centro,Corporate
+842,Nord,Consumer
+843,Isole,Home Office
+844,Nord,Corporate
+845,Sud,Home Office
+846,Isole,Corporate
+847,Centro,Consumer
+848,Isole,Corporate
+849,Nord,Consumer
+850,Nord,Consumer
+851,Nord,Home Office
+852,Nord,Home Office
+853,Nord,Consumer
+854,Sud,Consumer
+855,Isole,Home Office
+856,Isole,Home Office
+857,Sud,Consumer
+858,Centro,Home Office
+859,Sud,Corporate
+860,Sud,Consumer
+861,Centro,Consumer
+862,Sud,Home Office
+863,Sud,Home Office
+864,Sud,Corporate
+865,Isole,Home Office
+866,Nord,Consumer
+867,Centro,Home Office
+868,Sud,Corporate
+869,Sud,Corporate
+870,Nord,Home Office
+871,Isole,Corporate
+872,Sud,Corporate
+873,Nord,Home Office
+874,Centro,Consumer
+875,Sud,Home Office
+876,Isole,Consumer
+877,Nord,Corporate
+878,Sud,Corporate
+879,Nord,Home Office
+880,Nord,Home Office
+881,Isole,Consumer
+882,Sud,Consumer
+883,Centro,Consumer
+884,Nord,Consumer
+885,Nord,Home Office
+886,Sud,Home Office
+887,Nord,Corporate
+888,Isole,Consumer
+889,Isole,Home Office
+890,Sud,Corporate
+891,Isole,Home Office
+892,Isole,Corporate
+893,Sud,Consumer
+894,Nord,Consumer
+895,Sud,Corporate
+896,Nord,Corporate
+897,Sud,Consumer
+898,Isole,Consumer
+899,Sud,Corporate
+900,Centro,Consumer
+901,Nord,Corporate
+902,Nord,Consumer
+903,Nord,Consumer
+904,Centro,Consumer
+905,Isole,Corporate
+906,Sud,Consumer
+907,Isole,Consumer
+908,Centro,Corporate
+909,Isole,Home Office
+910,Isole,Home Office
+911,Nord,Corporate
+912,Centro,Home Office
+913,Isole,Home Office
+914,Sud,Home Office
+915,Sud,Consumer
+916,Isole,Home Office
+917,Isole,Home Office
+918,Isole,Corporate
+919,Nord,Consumer
+920,Isole,Corporate
+921,Sud,Corporate
+922,Sud,Corporate
+923,Isole,Consumer
+924,Sud,Corporate
+925,Centro,Corporate
+926,Centro,Corporate
+927,Centro,Home Office
+928,Centro,Corporate
+929,Nord,Corporate
+930,Isole,Consumer
+931,Nord,Consumer
+932,Centro,Consumer
+933,Sud,Home Office
+934,Centro,Corporate
+935,Isole,Corporate
+936,Isole,Home Office
+937,Isole,Corporate
+938,Isole,Consumer
+939,Isole,Consumer
+940,Isole,Home Office
+941,Sud,Home Office
+942,Nord,Corporate
+943,Sud,Home Office
+944,Isole,Corporate
+945,Isole,Home Office
+946,Isole,Consumer
+947,Sud,Home Office
+948,Centro,Corporate
+949,Isole,Consumer
+950,Sud,Corporate
+951,Nord,Home Office
+952,Isole,Consumer
+953,Nord,Home Office
+954,Isole,Home Office
+955,Nord,Corporate
+956,Centro,Consumer
+957,Nord,Consumer
+958,Isole,Consumer
+959,Isole,Home Office
+960,Centro,Consumer
+961,Nord,Home Office
+962,Nord,Home Office
+963,Nord,Consumer
+964,Isole,Corporate
+965,Sud,Home Office
+966,Centro,Home Office
+967,Nord,Corporate
+968,Isole,Consumer
+969,Isole,Consumer
+970,Nord,Corporate
+971,Isole,Corporate
+972,Isole,Corporate
+973,Centro,Corporate
+974,Isole,Corporate
+975,Nord,Corporate
+976,Sud,Home Office
+977,Isole,Corporate
+978,Sud,Consumer
+979,Sud,Home Office
+980,Isole,Consumer
+981,Centro,Corporate
+982,Centro,Home Office
+983,Nord,Home Office
+984,Nord,Home Office
+985,Isole,Consumer
+986,Centro,Corporate
+987,Isole,Home Office
+988,Centro,Home Office
+989,Sud,Home Office
+990,Centro,Consumer
+991,Nord,Home Office
+992,Isole,Corporate
+993,Isole,Corporate
+994,Sud,Consumer
+995,Sud,Corporate
+996,Isole,Corporate
+997,Centro,Home Office
+998,Isole,Corporate
+999,Isole,Home Office
+1000,Nord,Home Office
+1001,Nord,Home Office
+1002,Nord,Corporate
+1003,Sud,Consumer
+1004,Isole,Home Office
+1005,Isole,Corporate
+1006,Sud,Corporate
+1007,Centro,Consumer
+1008,Centro,Corporate
+1009,Centro,Home Office
+1010,Sud,Corporate
+1011,Centro,Corporate
+1012,Nord,Consumer
+1013,Centro,Consumer
+1014,Centro,Corporate
+1015,Nord,Corporate
+1016,Isole,Consumer
+1017,Centro,Corporate
+1018,Centro,Consumer
+1019,Centro,Consumer
+1020,Isole,Consumer
+1021,Nord,Home Office
+1022,Sud,Corporate
+1023,Sud,Home Office
+1024,Nord,Home Office
+1025,Isole,Home Office
+1026,Isole,Consumer
+1027,Isole,Corporate
+1028,Centro,Consumer
+1029,Sud,Corporate
+1030,Isole,Consumer
+1031,Centro,Corporate
+1032,Centro,Corporate
+1033,Centro,Corporate
+1034,Nord,Consumer
+1035,Nord,Consumer
+1036,Isole,Consumer
+1037,Isole,Home Office
+1038,Centro,Home Office
+1039,Nord,Home Office
+1040,Centro,Home Office
+1041,Sud,Corporate
+1042,Centro,Home Office
+1043,Nord,Home Office
+1044,Sud,Consumer
+1045,Isole,Corporate
+1046,Isole,Home Office
+1047,Centro,Corporate
+1048,Isole,Consumer
+1049,Centro,Consumer
+1050,Nord,Home Office
+1051,Centro,Corporate
+1052,Nord,Consumer
+1053,Nord,Corporate
+1054,Nord,Consumer
+1055,Nord,Consumer
+1056,Isole,Corporate
+1057,Sud,Consumer
+1058,Centro,Consumer
+1059,Isole,Consumer
+1060,Centro,Home Office
+1061,Sud,Consumer
+1062,Centro,Consumer
+1063,Isole,Home Office
+1064,Isole,Home Office
+1065,Sud,Consumer
+1066,Centro,Consumer
+1067,Sud,Home Office
+1068,Isole,Consumer
+1069,Sud,Consumer
+1070,Centro,Consumer
+1071,Sud,Home Office
+1072,Centro,Consumer
+1073,Nord,Consumer
+1074,Centro,Corporate
+1075,Nord,Home Office
+1076,Nord,Home Office
+1077,Isole,Home Office
+1078,Isole,Consumer
+1079,Sud,Corporate
+1080,Centro,Home Office
+1081,Nord,Consumer
+1082,Isole,Home Office
+1083,Isole,Corporate
+1084,Nord,Consumer
+1085,Centro,Home Office
+1086,Isole,Consumer
+1087,Nord,Consumer
+1088,Centro,Consumer
+1089,Centro,Consumer
+1090,Centro,Home Office
+1091,Isole,Consumer
+1092,Centro,Corporate
+1093,Isole,Corporate
+1094,Nord,Corporate
+1095,Isole,Corporate
+1096,Nord,Consumer
+1097,Sud,Consumer
+1098,Isole,Home Office
+1099,Isole,Consumer
+1100,Isole,Home Office
+1101,Sud,Home Office
+1102,Isole,Corporate
+1103,Nord,Corporate
+1104,Isole,Home Office
+1105,Nord,Home Office
+1106,Nord,Corporate
+1107,Nord,Corporate
+1108,Nord,Consumer
+1109,Centro,Home Office
+1110,Isole,Consumer
+1111,Centro,Corporate
+1112,Centro,Home Office
+1113,Isole,Consumer
+1114,Nord,Corporate
+1115,Sud,Consumer
+1116,Isole,Consumer
+1117,Nord,Home Office
+1118,Nord,Corporate
+1119,Nord,Corporate
+1120,Sud,Consumer
+1121,Sud,Corporate
+1122,Sud,Home Office
+1123,Isole,Corporate
+1124,Nord,Consumer
+1125,Isole,Home Office
+1126,Centro,Consumer
+1127,Sud,Corporate
+1128,Nord,Corporate
+1129,Nord,Home Office
+1130,Centro,Corporate
+1131,Centro,Home Office
+1132,Isole,Corporate
+1133,Nord,Home Office
+1134,Sud,Home Office
+1135,Centro,Corporate
+1136,Centro,Consumer
+1137,Sud,Corporate
+1138,Centro,Consumer
+1139,Nord,Corporate
+1140,Isole,Corporate
+1141,Nord,Corporate
+1142,Centro,Consumer
+1143,Isole,Home Office
+1144,Nord,Corporate
+1145,Nord,Corporate
+1146,Sud,Consumer
+1147,Isole,Corporate
+1148,Centro,Home Office
+1149,Isole,Consumer
+1150,Centro,Consumer
+1151,Nord,Consumer
+1152,Nord,Home Office
+1153,Nord,Home Office
+1154,Centro,Consumer
+1155,Nord,Corporate
+1156,Nord,Corporate
+1157,Nord,Home Office
+1158,Nord,Consumer
+1159,Sud,Consumer
+1160,Nord,Home Office
+1161,Nord,Consumer
+1162,Isole,Home Office
+1163,Nord,Home Office
+1164,Nord,Consumer
+1165,Isole,Consumer
+1166,Sud,Consumer
+1167,Nord,Corporate
+1168,Sud,Consumer
+1169,Nord,Consumer
+1170,Isole,Corporate
+1171,Nord,Home Office
+1172,Centro,Corporate
+1173,Nord,Home Office
+1174,Centro,Corporate
+1175,Centro,Corporate
+1176,Nord,Corporate
+1177,Centro,Corporate
+1178,Sud,Home Office
+1179,Nord,Corporate
+1180,Sud,Consumer
+1181,Nord,Consumer
+1182,Nord,Home Office
+1183,Nord,Corporate
+1184,Sud,Home Office
+1185,Centro,Corporate
+1186,Sud,Corporate
+1187,Centro,Consumer
+1188,Nord,Corporate
+1189,Nord,Home Office
+1190,Isole,Consumer
+1191,Nord,Consumer
+1192,Isole,Home Office
+1193,Sud,Consumer
+1194,Sud,Consumer
+1195,Isole,Corporate
+1196,Isole,Corporate
+1197,Nord,Consumer
+1198,Centro,Home Office
+1199,Nord,Home Office
+1200,Centro,Consumer
+1201,Isole,Consumer
+1202,Sud,Home Office
+1203,Sud,Corporate
+1204,Sud,Corporate
+1205,Nord,Corporate
+1206,Nord,Home Office
+1207,Isole,Consumer
+1208,Nord,Corporate
+1209,Sud,Corporate
+1210,Isole,Home Office
+1211,Sud,Home Office
+1212,Isole,Corporate
+1213,Isole,Consumer
+1214,Centro,Consumer
+1215,Nord,Home Office
+1216,Nord,Home Office
+1217,Nord,Corporate
+1218,Centro,Home Office
+1219,Sud,Corporate
+1220,Sud,Home Office
+1221,Centro,Consumer
+1222,Centro,Consumer
+1223,Centro,Consumer
+1224,Sud,Consumer
+1225,Isole,Home Office
+1226,Nord,Corporate
+1227,Sud,Corporate
+1228,Centro,Corporate
+1229,Nord,Consumer
+1230,Isole,Corporate
+1231,Sud,Consumer
+1232,Centro,Home Office
+1233,Centro,Consumer
+1234,Nord,Home Office
+1235,Centro,Home Office
+1236,Sud,Corporate
+1237,Isole,Corporate
+1238,Nord,Corporate
+1239,Nord,Consumer
+1240,Centro,Consumer
+1241,Nord,Corporate
+1242,Centro,Corporate
+1243,Isole,Consumer
+1244,Nord,Consumer
+1245,Centro,Consumer
+1246,Centro,Home Office
+1247,Nord,Corporate
+1248,Isole,Consumer
+1249,Nord,Consumer
+1250,Nord,Corporate
+1251,Isole,Corporate
+1252,Isole,Corporate
+1253,Centro,Home Office
+1254,Nord,Home Office
+1255,Sud,Consumer
+1256,Sud,Home Office
+1257,Centro,Home Office
+1258,Nord,Home Office
+1259,Centro,Corporate
+1260,Centro,Consumer
+1261,Nord,Home Office
+1262,Nord,Home Office
+1263,Sud,Home Office
+1264,Isole,Corporate
+1265,Nord,Consumer
+1266,Nord,Home Office
+1267,Nord,Consumer
+1268,Sud,Consumer
+1269,Isole,Corporate
+1270,Isole,Consumer
+1271,Isole,Consumer
+1272,Centro,Home Office
+1273,Centro,Consumer
+1274,Nord,Corporate
+1275,Sud,Home Office
+1276,Centro,Corporate
+1277,Sud,Consumer
+1278,Sud,Corporate
+1279,Sud,Corporate
+1280,Nord,Corporate
+1281,Sud,Corporate
+1282,Nord,Home Office
+1283,Nord,Home Office
+1284,Isole,Consumer
+1285,Centro,Corporate
+1286,Isole,Consumer
+1287,Nord,Home Office
+1288,Nord,Corporate
+1289,Sud,Corporate
+1290,Sud,Corporate
+1291,Nord,Consumer
+1292,Sud,Corporate
+1293,Sud,Corporate
+1294,Sud,Corporate
+1295,Sud,Home Office
+1296,Centro,Corporate
+1297,Sud,Corporate
+1298,Centro,Corporate
+1299,Nord,Consumer
+1300,Isole,Home Office
+1301,Sud,Home Office
+1302,Centro,Consumer
+1303,Nord,Corporate
+1304,Isole,Corporate
+1305,Nord,Home Office
+1306,Centro,Consumer
+1307,Nord,Consumer
+1308,Isole,Consumer
+1309,Sud,Consumer
+1310,Sud,Consumer
+1311,Sud,Corporate
+1312,Centro,Corporate
+1313,Sud,Consumer
+1314,Centro,Corporate
+1315,Centro,Consumer
+1316,Nord,Corporate
+1317,Sud,Home Office
+1318,Nord,Home Office
+1319,Isole,Consumer
+1320,Nord,Consumer
+1321,Nord,Consumer
+1322,Centro,Corporate
+1323,Nord,Consumer
+1324,Isole,Corporate
+1325,Isole,Consumer
+1326,Sud,Home Office
+1327,Isole,Corporate
+1328,Centro,Consumer
+1329,Nord,Corporate
+1330,Centro,Home Office
+1331,Isole,Corporate
+1332,Isole,Home Office
+1333,Sud,Corporate
+1334,Isole,Consumer
+1335,Centro,Corporate
+1336,Nord,Corporate
+1337,Sud,Home Office
+1338,Centro,Corporate
+1339,Sud,Consumer
+1340,Centro,Consumer
+1341,Isole,Consumer
+1342,Nord,Corporate
+1343,Nord,Corporate
+1344,Isole,Corporate
+1345,Isole,Home Office
+1346,Sud,Home Office
+1347,Sud,Home Office
+1348,Isole,Corporate
+1349,Isole,Corporate
+1350,Isole,Corporate
+1351,Centro,Home Office
+1352,Isole,Consumer
+1353,Isole,Consumer
+1354,Nord,Home Office
+1355,Centro,Consumer
+1356,Centro,Corporate
+1357,Isole,Home Office
+1358,Nord,Home Office
+1359,Nord,Corporate
+1360,Isole,Corporate
+1361,Centro,Home Office
+1362,Sud,Consumer
+1363,Centro,Corporate
+1364,Sud,Corporate
+1365,Nord,Home Office
+1366,Centro,Consumer
+1367,Centro,Home Office
+1368,Nord,Consumer
+1369,Sud,Consumer
+1370,Nord,Corporate
+1371,Isole,Corporate
+1372,Nord,Home Office
+1373,Centro,Corporate
+1374,Sud,Corporate
+1375,Isole,Home Office
+1376,Centro,Home Office
+1377,Centro,Home Office
+1378,Isole,Home Office
+1379,Sud,Home Office
+1380,Nord,Consumer
+1381,Nord,Consumer
+1382,Isole,Consumer
+1383,Sud,Home Office
+1384,Isole,Home Office
+1385,Centro,Home Office
+1386,Centro,Consumer
+1387,Nord,Home Office
+1388,Isole,Corporate
+1389,Sud,Corporate
+1390,Centro,Consumer
+1391,Centro,Home Office
+1392,Sud,Corporate
+1393,Nord,Home Office
+1394,Isole,Corporate
+1395,Isole,Home Office
+1396,Nord,Consumer
+1397,Isole,Home Office
+1398,Sud,Home Office
+1399,Sud,Corporate
+1400,Isole,Home Office
+1401,Nord,Corporate
+1402,Isole,Consumer
+1403,Nord,Home Office
+1404,Sud,Consumer
+1405,Nord,Corporate
+1406,Centro,Consumer
+1407,Centro,Corporate
+1408,Nord,Home Office
+1409,Sud,Home Office
+1410,Isole,Home Office
+1411,Isole,Corporate
+1412,Isole,Corporate
+1413,Centro,Corporate
+1414,Centro,Consumer
+1415,Sud,Consumer
+1416,Centro,Home Office
+1417,Isole,Consumer
+1418,Sud,Corporate
+1419,Isole,Corporate
+1420,Nord,Corporate
+1421,Centro,Home Office
+1422,Nord,Corporate
+1423,Centro,Consumer
+1424,Sud,Home Office
+1425,Nord,Corporate
+1426,Centro,Corporate
+1427,Nord,Consumer
+1428,Centro,Consumer
+1429,Sud,Consumer
+1430,Isole,Corporate
+1431,Isole,Consumer
+1432,Nord,Home Office
+1433,Nord,Corporate
+1434,Sud,Corporate
+1435,Sud,Home Office
+1436,Centro,Consumer
+1437,Nord,Consumer
+1438,Centro,Consumer
+1439,Nord,Corporate
+1440,Isole,Corporate
+1441,Nord,Home Office
+1442,Isole,Home Office
+1443,Isole,Corporate
+1444,Centro,Home Office
+1445,Isole,Corporate
+1446,Isole,Consumer
+1447,Centro,Consumer
+1448,Centro,Consumer
+1449,Isole,Consumer
+1450,Centro,Corporate
+1451,Centro,Consumer
+1452,Centro,Consumer
+1453,Centro,Home Office
+1454,Sud,Corporate
+1455,Sud,Home Office
+1456,Centro,Consumer
+1457,Nord,Consumer
+1458,Sud,Consumer
+1459,Nord,Consumer
+1460,Isole,Consumer
+1461,Nord,Home Office
+1462,Sud,Corporate
+1463,Sud,Home Office
+1464,Sud,Corporate
+1465,Sud,Consumer
+1466,Nord,Corporate
+1467,Centro,Consumer
+1468,Nord,Consumer
+1469,Isole,Home Office
+1470,Sud,Corporate
+1471,Isole,Corporate
+1472,Nord,Corporate
+1473,Centro,Home Office
+1474,Nord,Corporate
+1475,Nord,Consumer
+1476,Sud,Home Office
+1477,Centro,Corporate
+1478,Nord,Corporate
+1479,Sud,Corporate
+1480,Isole,Consumer
+1481,Sud,Consumer
+1482,Sud,Consumer
+1483,Centro,Consumer
+1484,Nord,Home Office
+1485,Centro,Corporate
+1486,Sud,Home Office
+1487,Sud,Corporate
+1488,Isole,Consumer
+1489,Centro,Corporate
+1490,Sud,Consumer
+1491,Sud,Corporate
+1492,Centro,Consumer
+1493,Sud,Consumer
+1494,Centro,Consumer
+1495,Centro,Consumer
+1496,Nord,Consumer
+1497,Centro,Home Office
+1498,Sud,Home Office
+1499,Isole,Consumer
+1500,Centro,Corporate
+1501,Centro,Corporate
+1502,Centro,Corporate
+1503,Isole,Home Office
+1504,Nord,Corporate
+1505,Isole,Corporate
+1506,Centro,Home Office
+1507,Centro,Home Office
+1508,Centro,Home Office
+1509,Nord,Consumer
+1510,Centro,Home Office
+1511,Sud,Home Office
+1512,Isole,Home Office
+1513,Sud,Corporate
+1514,Sud,Consumer
+1515,Isole,Home Office
+1516,Sud,Corporate
+1517,Nord,Consumer
+1518,Isole,Corporate
+1519,Nord,Home Office
+1520,Isole,Consumer
+1521,Centro,Consumer
+1522,Isole,Home Office
+1523,Nord,Home Office
+1524,Centro,Consumer
+1525,Sud,Consumer
+1526,Sud,Consumer
+1527,Nord,Consumer
+1528,Sud,Corporate
+1529,Nord,Consumer
+1530,Nord,Home Office
+1531,Isole,Home Office
+1532,Nord,Corporate
+1533,Centro,Consumer
+1534,Sud,Corporate
+1535,Centro,Home Office
+1536,Sud,Consumer
+1537,Sud,Corporate
+1538,Isole,Consumer
+1539,Isole,Home Office
+1540,Sud,Home Office
+1541,Isole,Home Office
+1542,Isole,Corporate
+1543,Sud,Corporate
+1544,Centro,Home Office
+1545,Nord,Corporate
+1546,Nord,Corporate
+1547,Isole,Consumer
+1548,Isole,Home Office
+1549,Sud,Consumer
+1550,Nord,Corporate
+1551,Sud,Corporate
+1552,Isole,Home Office
+1553,Centro,Consumer
+1554,Isole,Corporate
+1555,Sud,Corporate
+1556,Isole,Corporate
+1557,Isole,Home Office
+1558,Isole,Corporate
+1559,Centro,Consumer
+1560,Nord,Consumer
+1561,Sud,Consumer
+1562,Sud,Corporate
+1563,Isole,Home Office
+1564,Nord,Corporate
+1565,Sud,Consumer
+1566,Centro,Consumer
+1567,Isole,Consumer
+1568,Nord,Corporate
+1569,Centro,Home Office
+1570,Isole,Home Office
+1571,Centro,Corporate
+1572,Isole,Home Office
+1573,Isole,Corporate
+1574,Centro,Corporate
+1575,Sud,Home Office
+1576,Nord,Home Office
+1577,Nord,Corporate
+1578,Sud,Home Office
+1579,Centro,Home Office
+1580,Centro,Home Office
+1581,Centro,Corporate
+1582,Sud,Home Office
+1583,Nord,Home Office
+1584,Isole,Home Office
+1585,Sud,Corporate
+1586,Centro,Consumer
+1587,Centro,Corporate
+1588,Nord,Corporate
+1589,Sud,Consumer
+1590,Sud,Consumer
+1591,Isole,Home Office
+1592,Centro,Corporate
+1593,Centro,Home Office
+1594,Isole,Home Office
+1595,Nord,Home Office
+1596,Nord,Corporate
+1597,Nord,Corporate
+1598,Nord,Consumer
+1599,Sud,Corporate
+1600,Centro,Corporate
+1601,Nord,Corporate
+1602,Isole,Home Office
+1603,Sud,Home Office
+1604,Nord,Home Office
+1605,Isole,Corporate
+1606,Nord,Corporate
+1607,Centro,Corporate
+1608,Centro,Consumer
+1609,Isole,Corporate
+1610,Nord,Corporate
+1611,Nord,Home Office
+1612,Isole,Consumer
+1613,Sud,Home Office
+1614,Isole,Corporate
+1615,Centro,Corporate
+1616,Isole,Consumer
+1617,Centro,Corporate
+1618,Nord,Consumer
+1619,Isole,Home Office
+1620,Nord,Consumer
+1621,Nord,Consumer
+1622,Centro,Corporate
+1623,Isole,Consumer
+1624,Isole,Corporate
+1625,Nord,Home Office
+1626,Nord,Home Office
+1627,Nord,Corporate
+1628,Nord,Corporate
+1629,Nord,Corporate
+1630,Centro,Corporate
+1631,Centro,Corporate
+1632,Isole,Corporate
+1633,Isole,Home Office
+1634,Sud,Corporate
+1635,Sud,Corporate
+1636,Centro,Corporate
+1637,Centro,Consumer
+1638,Isole,Corporate
+1639,Nord,Consumer
+1640,Nord,Corporate
+1641,Sud,Corporate
+1642,Nord,Consumer
+1643,Sud,Corporate
+1644,Isole,Home Office
+1645,Sud,Consumer
+1646,Isole,Home Office
+1647,Nord,Home Office
+1648,Nord,Home Office
+1649,Centro,Home Office
+1650,Nord,Consumer
+1651,Isole,Home Office
+1652,Nord,Corporate
+1653,Sud,Corporate
+1654,Nord,Consumer
+1655,Nord,Home Office
+1656,Nord,Consumer
+1657,Nord,Home Office
+1658,Nord,Corporate
+1659,Centro,Consumer
+1660,Sud,Consumer
+1661,Isole,Consumer
+1662,Sud,Consumer
+1663,Isole,Corporate
+1664,Nord,Corporate
+1665,Sud,Corporate
+1666,Sud,Consumer
+1667,Isole,Corporate
+1668,Sud,Consumer
+1669,Isole,Home Office
+1670,Centro,Home Office
+1671,Sud,Home Office
+1672,Sud,Consumer
+1673,Sud,Consumer
+1674,Centro,Home Office
+1675,Isole,Corporate
+1676,Nord,Consumer
+1677,Sud,Home Office
+1678,Nord,Corporate
+1679,Isole,Consumer
+1680,Centro,Consumer
+1681,Centro,Consumer
+1682,Isole,Consumer
+1683,Centro,Home Office
+1684,Nord,Consumer
+1685,Isole,Corporate
+1686,Isole,Home Office
+1687,Sud,Home Office
+1688,Nord,Consumer
+1689,Sud,Home Office
+1690,Centro,Corporate
+1691,Nord,Home Office
+1692,Nord,Home Office
+1693,Nord,Corporate
+1694,Sud,Home Office
+1695,Nord,Home Office
+1696,Isole,Corporate
+1697,Sud,Home Office
+1698,Nord,Home Office
+1699,Nord,Corporate
+1700,Centro,Consumer
+1701,Nord,Consumer
+1702,Isole,Corporate
+1703,Sud,Home Office
+1704,Nord,Home Office
+1705,Nord,Home Office
+1706,Sud,Home Office
+1707,Centro,Home Office
+1708,Sud,Consumer
+1709,Nord,Corporate
+1710,Isole,Home Office
+1711,Nord,Home Office
+1712,Isole,Home Office
+1713,Sud,Corporate
+1714,Nord,Corporate
+1715,Centro,Corporate
+1716,Nord,Home Office
+1717,Centro,Corporate
+1718,Nord,Consumer
+1719,Centro,Home Office
+1720,Nord,Home Office
+1721,Sud,Corporate
+1722,Nord,Corporate
+1723,Isole,Corporate
+1724,Sud,Consumer
+1725,Centro,Consumer
+1726,Nord,Home Office
+1727,Sud,Consumer
+1728,Nord,Corporate
+1729,Centro,Consumer
+1730,Sud,Consumer
+1731,Isole,Corporate
+1732,Centro,Corporate
+1733,Sud,Corporate
+1734,Nord,Corporate
+1735,Centro,Corporate
+1736,Sud,Consumer
+1737,Isole,Corporate
+1738,Sud,Consumer
+1739,Centro,Home Office
+1740,Nord,Consumer
+1741,Isole,Consumer
+1742,Sud,Corporate
+1743,Sud,Corporate
+1744,Isole,Home Office
+1745,Isole,Corporate
+1746,Centro,Corporate
+1747,Sud,Corporate
+1748,Centro,Home Office
+1749,Isole,Consumer
+1750,Nord,Consumer
+1751,Nord,Consumer
+1752,Nord,Consumer
+1753,Sud,Corporate
+1754,Isole,Consumer
+1755,Isole,Consumer
+1756,Sud,Home Office
+1757,Sud,Home Office
+1758,Isole,Home Office
+1759,Nord,Home Office
+1760,Nord,Corporate
+1761,Nord,Corporate
+1762,Nord,Consumer
+1763,Centro,Home Office
+1764,Centro,Consumer
+1765,Nord,Home Office
+1766,Isole,Consumer
+1767,Nord,Consumer
+1768,Sud,Consumer
+1769,Isole,Consumer
+1770,Isole,Home Office
+1771,Sud,Consumer
+1772,Sud,Home Office
+1773,Isole,Consumer
+1774,Centro,Home Office
+1775,Isole,Home Office
+1776,Isole,Consumer
+1777,Sud,Consumer
+1778,Isole,Consumer
+1779,Centro,Consumer
+1780,Nord,Home Office
+1781,Centro,Corporate
+1782,Centro,Home Office
+1783,Nord,Home Office
+1784,Isole,Home Office
+1785,Isole,Home Office
+1786,Nord,Home Office
+1787,Centro,Home Office
+1788,Sud,Corporate
+1789,Sud,Consumer
+1790,Sud,Home Office
+1791,Nord,Consumer
+1792,Nord,Corporate
+1793,Sud,Consumer
+1794,Isole,Corporate
+1795,Isole,Corporate
+1796,Isole,Consumer
+1797,Nord,Home Office
+1798,Centro,Home Office
+1799,Centro,Corporate
+1800,Nord,Consumer
+1801,Isole,Corporate
+1802,Sud,Consumer
+1803,Centro,Home Office
+1804,Centro,Consumer
+1805,Isole,Home Office
+1806,Isole,Home Office
+1807,Isole,Corporate
+1808,Isole,Consumer
+1809,Sud,Consumer
+1810,Centro,Corporate
+1811,Sud,Consumer
+1812,Sud,Corporate
+1813,Isole,Consumer
+1814,Isole,Home Office
+1815,Centro,Consumer
+1816,Sud,Corporate
+1817,Centro,Consumer
+1818,Isole,Consumer
+1819,Sud,Home Office
+1820,Nord,Home Office
+1821,Sud,Home Office
+1822,Sud,Home Office
+1823,Sud,Corporate
+1824,Nord,Home Office
+1825,Isole,Consumer
+1826,Centro,Corporate
+1827,Isole,Corporate
+1828,Centro,Corporate
+1829,Nord,Home Office
+1830,Centro,Corporate
+1831,Centro,Consumer
+1832,Nord,Corporate
+1833,Nord,Corporate
+1834,Nord,Corporate
+1835,Centro,Corporate
+1836,Isole,Home Office
+1837,Centro,Corporate
+1838,Centro,Corporate
+1839,Sud,Corporate
+1840,Sud,Home Office
+1841,Isole,Home Office
+1842,Sud,Consumer
+1843,Centro,Consumer
+1844,Centro,Consumer
+1845,Nord,Corporate
+1846,Nord,Consumer
+1847,Centro,Corporate
+1848,Sud,Consumer
+1849,Isole,Home Office
+1850,Sud,Corporate
+1851,Centro,Corporate
+1852,Centro,Corporate
+1853,Sud,Consumer
+1854,Nord,Consumer
+1855,Nord,Corporate
+1856,Isole,Corporate
+1857,Isole,Consumer
+1858,Nord,Home Office
+1859,Sud,Corporate
+1860,Isole,Home Office
+1861,Nord,Consumer
+1862,Isole,Consumer
+1863,Nord,Home Office
+1864,Nord,Home Office
+1865,Centro,Corporate
+1866,Centro,Corporate
+1867,Isole,Consumer
+1868,Centro,Consumer
+1869,Nord,Consumer
+1870,Centro,Corporate
+1871,Nord,Home Office
+1872,Isole,Home Office
+1873,Sud,Consumer
+1874,Centro,Consumer
+1875,Isole,Corporate
+1876,Nord,Home Office
+1877,Nord,Home Office
+1878,Nord,Consumer
+1879,Isole,Consumer
+1880,Sud,Corporate
+1881,Isole,Home Office
+1882,Isole,Consumer
+1883,Centro,Home Office
+1884,Nord,Corporate
+1885,Centro,Consumer
+1886,Isole,Corporate
+1887,Nord,Consumer
+1888,Isole,Corporate
+1889,Nord,Consumer
+1890,Nord,Home Office
+1891,Sud,Corporate
+1892,Isole,Consumer
+1893,Centro,Consumer
+1894,Sud,Consumer
+1895,Sud,Home Office
+1896,Isole,Consumer
+1897,Isole,Consumer
+1898,Centro,Corporate
+1899,Sud,Corporate
+1900,Sud,Corporate
+1901,Centro,Consumer
+1902,Sud,Consumer
+1903,Nord,Corporate
+1904,Centro,Home Office
+1905,Sud,Consumer
+1906,Nord,Corporate
+1907,Nord,Corporate
+1908,Isole,Consumer
+1909,Nord,Corporate
+1910,Isole,Corporate
+1911,Centro,Consumer
+1912,Centro,Consumer
+1913,Isole,Corporate
+1914,Isole,Consumer
+1915,Nord,Corporate
+1916,Sud,Home Office
+1917,Nord,Home Office
+1918,Isole,Corporate
+1919,Centro,Home Office
+1920,Nord,Consumer
+1921,Sud,Corporate
+1922,Sud,Home Office
+1923,Isole,Consumer
+1924,Isole,Corporate
+1925,Sud,Corporate
+1926,Centro,Consumer
+1927,Centro,Consumer
+1928,Nord,Home Office
+1929,Centro,Corporate
+1930,Nord,Home Office
+1931,Nord,Corporate
+1932,Isole,Consumer
+1933,Centro,Home Office
+1934,Sud,Corporate
+1935,Nord,Corporate
+1936,Nord,Home Office
+1937,Isole,Consumer
+1938,Centro,Home Office
+1939,Nord,Home Office
+1940,Centro,Home Office
+1941,Isole,Home Office
+1942,Isole,Consumer
+1943,Nord,Consumer
+1944,Isole,Home Office
+1945,Centro,Corporate
+1946,Centro,Consumer
+1947,Isole,Home Office
+1948,Centro,Consumer
+1949,Centro,Home Office
+1950,Nord,Corporate
+1951,Isole,Consumer
+1952,Nord,Home Office
+1953,Isole,Consumer
+1954,Sud,Home Office
+1955,Sud,Corporate
+1956,Sud,Consumer
+1957,Isole,Consumer
+1958,Isole,Home Office
+1959,Isole,Home Office
+1960,Isole,Consumer
+1961,Centro,Corporate
+1962,Sud,Corporate
+1963,Nord,Home Office
+1964,Sud,Consumer
+1965,Centro,Consumer
+1966,Sud,Corporate
+1967,Isole,Home Office
+1968,Sud,Corporate
+1969,Sud,Corporate
+1970,Nord,Corporate
+1971,Isole,Corporate
+1972,Centro,Home Office
+1973,Isole,Corporate
+1974,Isole,Consumer
+1975,Centro,Home Office
+1976,Nord,Corporate
+1977,Nord,Consumer
+1978,Isole,Corporate
+1979,Nord,Consumer
+1980,Isole,Consumer
+1981,Sud,Consumer
+1982,Isole,Corporate
+1983,Isole,Corporate
+1984,Isole,Home Office
+1985,Sud,Consumer
+1986,Isole,Home Office
+1987,Centro,Home Office
+1988,Isole,Consumer
+1989,Centro,Home Office
+1990,Isole,Consumer
+1991,Nord,Consumer
+1992,Sud,Consumer
+1993,Centro,Corporate
+1994,Sud,Home Office
+1995,Nord,Corporate
+1996,Centro,Home Office
+1997,Nord,Home Office
+1998,Nord,Consumer
+1999,Nord,Home Office
+2000,Centro,Home Office
+2001,Nord,Home Office
+2002,Nord,Corporate
+2003,Isole,Consumer
+2004,Isole,Corporate
+2005,Isole,Consumer
+2006,Nord,Consumer
+2007,Isole,Home Office
+2008,Isole,Consumer
+2009,Nord,Home Office
+2010,Centro,Corporate
+2011,Isole,Home Office
+2012,Isole,Corporate
+2013,Isole,Home Office
+2014,Nord,Consumer
+2015,Sud,Home Office
+2016,Sud,Home Office
+2017,Centro,Consumer
+2018,Sud,Corporate
+2019,Nord,Corporate
+2020,Nord,Home Office
+2021,Centro,Corporate
+2022,Nord,Consumer
+2023,Centro,Consumer
+2024,Sud,Home Office
+2025,Sud,Consumer
+2026,Sud,Corporate
+2027,Centro,Corporate
+2028,Sud,Corporate
+2029,Sud,Consumer
+2030,Sud,Consumer
+2031,Sud,Consumer
+2032,Centro,Home Office
+2033,Sud,Consumer
+2034,Sud,Corporate
+2035,Centro,Home Office
+2036,Centro,Corporate
+2037,Centro,Consumer
+2038,Isole,Corporate
+2039,Nord,Consumer
+2040,Nord,Consumer
+2041,Nord,Consumer
+2042,Nord,Corporate
+2043,Sud,Home Office
+2044,Isole,Corporate
+2045,Isole,Home Office
+2046,Nord,Corporate
+2047,Nord,Consumer
+2048,Centro,Consumer
+2049,Sud,Corporate
+2050,Nord,Home Office
+2051,Isole,Home Office
+2052,Sud,Consumer
+2053,Sud,Home Office
+2054,Sud,Corporate
+2055,Nord,Home Office
+2056,Sud,Consumer
+2057,Nord,Home Office
+2058,Sud,Corporate
+2059,Nord,Home Office
+2060,Centro,Consumer
+2061,Centro,Consumer
+2062,Nord,Consumer
+2063,Sud,Consumer
+2064,Centro,Corporate
+2065,Nord,Consumer
+2066,Sud,Consumer
+2067,Centro,Home Office
+2068,Sud,Corporate
+2069,Centro,Consumer
+2070,Isole,Corporate
+2071,Nord,Consumer
+2072,Centro,Corporate
+2073,Nord,Consumer
+2074,Centro,Corporate
+2075,Sud,Home Office
+2076,Nord,Consumer
+2077,Nord,Corporate
+2078,Isole,Home Office
+2079,Centro,Consumer
+2080,Centro,Corporate
+2081,Sud,Home Office
+2082,Isole,Consumer
+2083,Isole,Home Office
+2084,Sud,Corporate
+2085,Centro,Corporate
+2086,Nord,Consumer
+2087,Isole,Home Office
+2088,Centro,Home Office
+2089,Nord,Consumer
+2090,Sud,Consumer
+2091,Sud,Consumer
+2092,Centro,Consumer
+2093,Isole,Home Office
+2094,Nord,Consumer
+2095,Nord,Corporate
+2096,Sud,Consumer
+2097,Sud,Consumer
+2098,Centro,Consumer
+2099,Centro,Consumer
+2100,Isole,Corporate
+2101,Sud,Corporate
+2102,Centro,Corporate
+2103,Nord,Consumer
+2104,Isole,Corporate
+2105,Nord,Consumer
+2106,Centro,Corporate
+2107,Nord,Home Office
+2108,Sud,Consumer
+2109,Sud,Home Office
+2110,Nord,Corporate
+2111,Isole,Home Office
+2112,Centro,Corporate
+2113,Nord,Home Office
+2114,Isole,Corporate
+2115,Sud,Home Office
+2116,Isole,Consumer
+2117,Isole,Consumer
+2118,Sud,Corporate
+2119,Sud,Home Office
+2120,Sud,Corporate
+2121,Centro,Home Office
+2122,Sud,Corporate
+2123,Sud,Consumer
+2124,Nord,Home Office
+2125,Centro,Home Office
+2126,Isole,Home Office
+2127,Nord,Consumer
+2128,Centro,Consumer
+2129,Sud,Consumer
+2130,Isole,Home Office
+2131,Isole,Home Office
+2132,Isole,Corporate
+2133,Nord,Consumer
+2134,Sud,Consumer
+2135,Sud,Consumer
+2136,Sud,Corporate
+2137,Sud,Home Office
+2138,Nord,Consumer
+2139,Isole,Home Office
+2140,Sud,Corporate
+2141,Nord,Home Office
+2142,Sud,Corporate
+2143,Nord,Consumer
+2144,Nord,Consumer
+2145,Centro,Home Office
+2146,Nord,Home Office
+2147,Isole,Home Office
+2148,Nord,Corporate
+2149,Nord,Consumer
+2150,Centro,Home Office
+2151,Nord,Home Office
+2152,Isole,Corporate
+2153,Centro,Corporate
+2154,Nord,Consumer
+2155,Isole,Corporate
+2156,Nord,Consumer
+2157,Nord,Home Office
+2158,Nord,Consumer
+2159,Sud,Corporate
+2160,Centro,Corporate
+2161,Isole,Home Office
+2162,Centro,Home Office
+2163,Centro,Consumer
+2164,Nord,Corporate
+2165,Nord,Consumer
+2166,Sud,Consumer
+2167,Nord,Corporate
+2168,Centro,Corporate
+2169,Centro,Home Office
+2170,Centro,Home Office
+2171,Sud,Consumer
+2172,Sud,Home Office
+2173,Nord,Corporate
+2174,Isole,Corporate
+2175,Nord,Consumer
+2176,Nord,Consumer
+2177,Nord,Consumer
+2178,Isole,Corporate
+2179,Isole,Corporate
+2180,Centro,Corporate
+2181,Nord,Consumer
+2182,Sud,Home Office
+2183,Nord,Corporate
+2184,Sud,Corporate
+2185,Centro,Home Office
+2186,Isole,Corporate
+2187,Sud,Corporate
+2188,Sud,Home Office
+2189,Sud,Home Office
+2190,Isole,Consumer
+2191,Nord,Corporate
+2192,Centro,Consumer
+2193,Centro,Corporate
+2194,Sud,Home Office
+2195,Nord,Consumer
+2196,Sud,Corporate
+2197,Sud,Corporate
+2198,Nord,Home Office
+2199,Nord,Consumer
+2200,Centro,Home Office
+2201,Centro,Corporate
+2202,Isole,Home Office
+2203,Isole,Corporate
+2204,Nord,Consumer
+2205,Sud,Consumer
+2206,Centro,Corporate
+2207,Sud,Corporate
+2208,Sud,Consumer
+2209,Isole,Consumer
+2210,Nord,Corporate
+2211,Centro,Home Office
+2212,Nord,Corporate
+2213,Isole,Home Office
+2214,Centro,Corporate
+2215,Sud,Consumer
+2216,Isole,Corporate
+2217,Isole,Corporate
+2218,Centro,Home Office
+2219,Centro,Home Office
+2220,Nord,Corporate
+2221,Sud,Home Office
+2222,Sud,Corporate
+2223,Isole,Consumer
+2224,Centro,Corporate
+2225,Sud,Consumer
+2226,Centro,Corporate
+2227,Centro,Consumer
+2228,Nord,Home Office
+2229,Nord,Consumer
+2230,Centro,Consumer
+2231,Isole,Corporate
+2232,Centro,Consumer
+2233,Centro,Corporate
+2234,Nord,Consumer
+2235,Centro,Home Office
+2236,Centro,Home Office
+2237,Isole,Home Office
+2238,Centro,Consumer
+2239,Sud,Consumer
+2240,Sud,Consumer
+2241,Centro,Home Office
+2242,Isole,Corporate
+2243,Sud,Consumer
+2244,Sud,Consumer
+2245,Nord,Consumer
+2246,Sud,Consumer
+2247,Centro,Consumer
+2248,Centro,Consumer
+2249,Nord,Corporate
+2250,Centro,Home Office
+2251,Sud,Consumer
+2252,Isole,Consumer
+2253,Nord,Corporate
+2254,Nord,Corporate
+2255,Isole,Home Office
+2256,Isole,Home Office
+2257,Centro,Consumer
+2258,Isole,Home Office
+2259,Isole,Home Office
+2260,Nord,Corporate
+2261,Nord,Consumer
+2262,Isole,Corporate
+2263,Sud,Consumer
+2264,Nord,Home Office
+2265,Centro,Consumer
+2266,Sud,Corporate
+2267,Sud,Consumer
+2268,Isole,Consumer
+2269,Isole,Consumer
+2270,Nord,Corporate
+2271,Sud,Home Office
+2272,Nord,Corporate
+2273,Nord,Consumer
+2274,Isole,Corporate
+2275,Nord,Corporate
+2276,Centro,Consumer
+2277,Isole,Home Office
+2278,Sud,Corporate
+2279,Isole,Consumer
+2280,Sud,Home Office
+2281,Centro,Home Office
+2282,Nord,Consumer
+2283,Sud,Home Office
+2284,Isole,Consumer
+2285,Sud,Consumer
+2286,Sud,Corporate
+2287,Nord,Consumer
+2288,Nord,Consumer
+2289,Nord,Home Office
+2290,Nord,Consumer
+2291,Nord,Corporate
+2292,Centro,Home Office
+2293,Nord,Consumer
+2294,Nord,Home Office
+2295,Nord,Corporate
+2296,Nord,Home Office
+2297,Nord,Home Office
+2298,Centro,Consumer
+2299,Isole,Corporate
+2300,Isole,Corporate
+2301,Sud,Corporate
+2302,Nord,Consumer
+2303,Nord,Corporate
+2304,Isole,Corporate
+2305,Isole,Consumer
+2306,Nord,Consumer
+2307,Nord,Corporate
+2308,Isole,Home Office
+2309,Centro,Home Office
+2310,Sud,Consumer
+2311,Isole,Home Office
+2312,Sud,Corporate
+2313,Isole,Consumer
+2314,Sud,Home Office
+2315,Sud,Consumer
+2316,Sud,Home Office
+2317,Sud,Consumer
+2318,Nord,Corporate
+2319,Nord,Home Office
+2320,Nord,Consumer
+2321,Nord,Corporate
+2322,Sud,Consumer
+2323,Centro,Consumer
+2324,Centro,Corporate
+2325,Centro,Home Office
+2326,Centro,Corporate
+2327,Sud,Corporate
+2328,Isole,Corporate
+2329,Centro,Home Office
+2330,Centro,Corporate
+2331,Centro,Consumer
+2332,Nord,Consumer
+2333,Centro,Consumer
+2334,Centro,Home Office
+2335,Sud,Home Office
+2336,Sud,Corporate
+2337,Isole,Corporate
+2338,Isole,Corporate
+2339,Sud,Corporate
+2340,Nord,Consumer
+2341,Isole,Home Office
+2342,Sud,Consumer
+2343,Sud,Home Office
+2344,Sud,Corporate
+2345,Nord,Consumer
+2346,Nord,Home Office
+2347,Sud,Corporate
+2348,Sud,Corporate
+2349,Nord,Consumer
+2350,Centro,Consumer
+2351,Isole,Home Office
+2352,Centro,Consumer
+2353,Sud,Corporate
+2354,Nord,Corporate
+2355,Sud,Consumer
+2356,Centro,Consumer
+2357,Nord,Home Office
+2358,Nord,Corporate
+2359,Centro,Home Office
+2360,Centro,Home Office
+2361,Centro,Consumer
+2362,Sud,Corporate
+2363,Sud,Corporate
+2364,Isole,Corporate
+2365,Nord,Home Office
+2366,Nord,Home Office
+2367,Nord,Consumer
+2368,Isole,Consumer
+2369,Centro,Consumer
+2370,Nord,Consumer
+2371,Isole,Home Office
+2372,Isole,Consumer
+2373,Centro,Home Office
+2374,Sud,Home Office
+2375,Centro,Home Office
+2376,Sud,Corporate
+2377,Nord,Consumer
+2378,Isole,Consumer
+2379,Centro,Consumer
+2380,Isole,Corporate
+2381,Nord,Corporate
+2382,Nord,Corporate
+2383,Nord,Corporate
+2384,Isole,Corporate
+2385,Centro,Consumer
+2386,Nord,Corporate
+2387,Sud,Corporate
+2388,Isole,Corporate
+2389,Nord,Corporate
+2390,Sud,Home Office
+2391,Isole,Home Office
+2392,Sud,Home Office
+2393,Sud,Home Office
+2394,Centro,Home Office
+2395,Nord,Corporate
+2396,Isole,Consumer
+2397,Sud,Home Office
+2398,Nord,Corporate
+2399,Nord,Home Office
+2400,Isole,Home Office
+2401,Sud,Consumer
+2402,Isole,Consumer
+2403,Nord,Home Office
+2404,Nord,Home Office
+2405,Sud,Corporate
+2406,Nord,Consumer
+2407,Nord,Home Office
+2408,Nord,Corporate
+2409,Nord,Home Office
+2410,Isole,Consumer
+2411,Nord,Consumer
+2412,Sud,Consumer
+2413,Sud,Home Office
+2414,Nord,Consumer
+2415,Isole,Corporate
+2416,Isole,Consumer
+2417,Centro,Corporate
+2418,Nord,Corporate
+2419,Isole,Consumer
+2420,Centro,Home Office
+2421,Isole,Home Office
+2422,Centro,Home Office
+2423,Sud,Home Office
+2424,Nord,Corporate
+2425,Sud,Consumer
+2426,Centro,Home Office
+2427,Isole,Home Office
+2428,Centro,Consumer
+2429,Isole,Consumer
+2430,Nord,Home Office
+2431,Nord,Corporate
+2432,Nord,Corporate
+2433,Centro,Consumer
+2434,Centro,Home Office
+2435,Centro,Consumer
+2436,Isole,Home Office
+2437,Nord,Corporate
+2438,Nord,Consumer
+2439,Nord,Consumer
+2440,Isole,Corporate
+2441,Centro,Consumer
+2442,Centro,Consumer
+2443,Centro,Consumer
+2444,Nord,Consumer
+2445,Isole,Consumer
+2446,Nord,Corporate
+2447,Centro,Home Office
+2448,Isole,Corporate
+2449,Centro,Consumer
+2450,Sud,Corporate
+2451,Sud,Consumer
+2452,Centro,Consumer
+2453,Isole,Corporate
+2454,Sud,Consumer
+2455,Sud,Corporate
+2456,Nord,Home Office
+2457,Isole,Consumer
+2458,Sud,Consumer
+2459,Isole,Home Office
+2460,Nord,Corporate
+2461,Isole,Home Office
+2462,Sud,Consumer
+2463,Nord,Consumer
+2464,Sud,Consumer
+2465,Sud,Corporate
+2466,Sud,Corporate
+2467,Isole,Consumer
+2468,Centro,Home Office
+2469,Nord,Corporate
+2470,Nord,Corporate
+2471,Sud,Corporate
+2472,Nord,Consumer
+2473,Sud,Home Office
+2474,Nord,Home Office
+2475,Nord,Consumer
+2476,Centro,Consumer
+2477,Nord,Corporate
+2478,Sud,Consumer
+2479,Centro,Corporate
+2480,Sud,Corporate
+2481,Sud,Consumer
+2482,Nord,Corporate
+2483,Centro,Consumer
+2484,Sud,Corporate
+2485,Isole,Consumer
+2486,Nord,Home Office
+2487,Isole,Corporate
+2488,Sud,Consumer
+2489,Sud,Home Office
+2490,Sud,Corporate
+2491,Nord,Home Office
+2492,Isole,Consumer
+2493,Centro,Home Office
+2494,Isole,Corporate
+2495,Isole,Corporate
+2496,Isole,Consumer
+2497,Centro,Corporate
+2498,Nord,Corporate
+2499,Centro,Home Office
+2500,Nord,Consumer
+2501,Centro,Consumer
+2502,Isole,Corporate
+2503,Nord,Home Office
+2504,Isole,Home Office
+2505,Nord,Corporate
+2506,Isole,Corporate
+2507,Sud,Corporate
+2508,Nord,Corporate
+2509,Isole,Home Office
+2510,Isole,Home Office
+2511,Isole,Consumer
+2512,Sud,Consumer
+2513,Sud,Home Office
+2514,Centro,Consumer
+2515,Centro,Corporate
+2516,Centro,Consumer
+2517,Sud,Home Office
+2518,Nord,Consumer
+2519,Centro,Consumer
+2520,Sud,Consumer
+2521,Isole,Home Office
+2522,Sud,Home Office
+2523,Isole,Corporate
+2524,Centro,Home Office
+2525,Centro,Home Office
+2526,Centro,Corporate
+2527,Isole,Consumer
+2528,Isole,Consumer
+2529,Nord,Corporate
+2530,Sud,Corporate
+2531,Centro,Home Office
+2532,Sud,Home Office
+2533,Isole,Consumer
+2534,Sud,Corporate
+2535,Isole,Home Office
+2536,Isole,Home Office
+2537,Isole,Consumer
+2538,Sud,Corporate
+2539,Nord,Home Office
+2540,Centro,Home Office
+2541,Isole,Home Office
+2542,Isole,Corporate
+2543,Sud,Consumer
+2544,Isole,Home Office
+2545,Centro,Home Office
+2546,Isole,Consumer
+2547,Sud,Consumer
+2548,Sud,Corporate
+2549,Centro,Home Office
+2550,Isole,Home Office
+2551,Centro,Consumer
+2552,Sud,Corporate
+2553,Centro,Home Office
+2554,Sud,Corporate
+2555,Centro,Consumer
+2556,Nord,Home Office
+2557,Centro,Corporate
+2558,Centro,Corporate
+2559,Centro,Consumer
+2560,Sud,Corporate
+2561,Isole,Home Office
+2562,Sud,Consumer
+2563,Nord,Corporate
+2564,Nord,Consumer
+2565,Nord,Corporate
+2566,Isole,Consumer
+2567,Sud,Corporate
+2568,Sud,Home Office
+2569,Centro,Consumer
+2570,Centro,Home Office
+2571,Centro,Corporate
+2572,Sud,Home Office
+2573,Sud,Consumer
+2574,Centro,Corporate
+2575,Centro,Consumer
+2576,Sud,Home Office
+2577,Nord,Consumer
+2578,Sud,Consumer
+2579,Centro,Consumer
+2580,Isole,Corporate
+2581,Isole,Corporate
+2582,Sud,Home Office
+2583,Isole,Corporate
+2584,Sud,Consumer
+2585,Centro,Corporate
+2586,Isole,Corporate
+2587,Centro,Consumer
+2588,Sud,Consumer
+2589,Sud,Consumer
+2590,Isole,Corporate
+2591,Sud,Home Office
+2592,Centro,Home Office
+2593,Sud,Consumer
+2594,Sud,Consumer
+2595,Centro,Home Office
+2596,Sud,Home Office
+2597,Centro,Corporate
+2598,Centro,Home Office
+2599,Sud,Home Office
+2600,Isole,Corporate
+2601,Sud,Consumer
+2602,Nord,Corporate
+2603,Sud,Corporate
+2604,Nord,Corporate
+2605,Isole,Consumer
+2606,Nord,Corporate
+2607,Sud,Home Office
+2608,Isole,Home Office
+2609,Centro,Corporate
+2610,Isole,Home Office
+2611,Centro,Consumer
+2612,Centro,Consumer
+2613,Sud,Corporate
+2614,Isole,Home Office
+2615,Isole,Home Office
+2616,Isole,Home Office
+2617,Sud,Home Office
+2618,Nord,Consumer
+2619,Sud,Corporate
+2620,Isole,Corporate
+2621,Sud,Home Office
+2622,Centro,Consumer
+2623,Isole,Home Office
+2624,Isole,Corporate
+2625,Centro,Consumer
+2626,Centro,Home Office
+2627,Sud,Corporate
+2628,Centro,Home Office
+2629,Sud,Corporate
+2630,Sud,Consumer
+2631,Nord,Corporate
+2632,Sud,Consumer
+2633,Nord,Home Office
+2634,Nord,Home Office
+2635,Isole,Corporate
+2636,Isole,Consumer
+2637,Sud,Corporate
+2638,Sud,Consumer
+2639,Nord,Home Office
+2640,Isole,Consumer
+2641,Nord,Home Office
+2642,Centro,Consumer
+2643,Nord,Corporate
+2644,Isole,Consumer
+2645,Isole,Corporate
+2646,Sud,Home Office
+2647,Centro,Corporate
+2648,Sud,Corporate
+2649,Centro,Corporate
+2650,Isole,Consumer
+2651,Isole,Corporate
+2652,Nord,Consumer
+2653,Sud,Corporate
+2654,Nord,Corporate
+2655,Sud,Corporate
+2656,Nord,Consumer
+2657,Nord,Consumer
+2658,Nord,Consumer
+2659,Sud,Consumer
+2660,Nord,Consumer
+2661,Sud,Consumer
+2662,Centro,Home Office
+2663,Isole,Home Office
+2664,Isole,Corporate
+2665,Centro,Consumer
+2666,Centro,Home Office
+2667,Sud,Corporate
+2668,Nord,Home Office
+2669,Sud,Consumer
+2670,Centro,Corporate
+2671,Isole,Corporate
+2672,Sud,Home Office
+2673,Centro,Corporate
+2674,Isole,Home Office
+2675,Centro,Consumer
+2676,Centro,Home Office
+2677,Nord,Consumer
+2678,Nord,Home Office
+2679,Nord,Home Office
+2680,Sud,Consumer
+2681,Centro,Home Office
+2682,Centro,Corporate
+2683,Isole,Home Office
+2684,Centro,Corporate
+2685,Nord,Corporate
+2686,Sud,Consumer
+2687,Centro,Consumer
+2688,Nord,Consumer
+2689,Centro,Consumer
+2690,Centro,Corporate
+2691,Centro,Home Office
+2692,Isole,Home Office
+2693,Centro,Corporate
+2694,Isole,Home Office
+2695,Centro,Corporate
+2696,Centro,Home Office
+2697,Nord,Home Office
+2698,Isole,Corporate
+2699,Sud,Corporate
+2700,Sud,Corporate
+2701,Centro,Consumer
+2702,Centro,Consumer
+2703,Sud,Corporate
+2704,Isole,Consumer
+2705,Centro,Consumer
+2706,Nord,Corporate
+2707,Centro,Corporate
+2708,Isole,Consumer
+2709,Centro,Consumer
+2710,Nord,Corporate
+2711,Centro,Corporate
+2712,Nord,Corporate
+2713,Isole,Corporate
+2714,Sud,Home Office
+2715,Isole,Consumer
+2716,Sud,Corporate
+2717,Centro,Home Office
+2718,Centro,Home Office
+2719,Nord,Consumer
+2720,Isole,Consumer
+2721,Isole,Corporate
+2722,Centro,Corporate
+2723,Nord,Consumer
+2724,Nord,Corporate
+2725,Sud,Corporate
+2726,Nord,Consumer
+2727,Isole,Corporate
+2728,Nord,Corporate
+2729,Sud,Home Office
+2730,Nord,Home Office
+2731,Isole,Consumer
+2732,Sud,Corporate
+2733,Nord,Home Office
+2734,Isole,Corporate
+2735,Sud,Corporate
+2736,Isole,Consumer
+2737,Centro,Home Office
+2738,Isole,Consumer
+2739,Nord,Consumer
+2740,Centro,Consumer
+2741,Isole,Consumer
+2742,Centro,Home Office
+2743,Nord,Home Office
+2744,Centro,Corporate
+2745,Centro,Corporate
+2746,Nord,Home Office
+2747,Sud,Home Office
+2748,Nord,Corporate
+2749,Centro,Consumer
+2750,Isole,Home Office
+2751,Isole,Consumer
+2752,Nord,Home Office
+2753,Nord,Consumer
+2754,Centro,Consumer
+2755,Sud,Corporate
+2756,Sud,Consumer
+2757,Sud,Consumer
+2758,Nord,Consumer
+2759,Isole,Home Office
+2760,Centro,Corporate
+2761,Centro,Consumer
+2762,Sud,Corporate
+2763,Isole,Corporate
+2764,Centro,Corporate
+2765,Centro,Home Office
+2766,Sud,Consumer
+2767,Isole,Corporate
+2768,Nord,Consumer
+2769,Nord,Consumer
+2770,Centro,Consumer
+2771,Isole,Corporate
+2772,Isole,Corporate
+2773,Isole,Home Office
+2774,Nord,Corporate
+2775,Nord,Corporate
+2776,Nord,Consumer
+2777,Sud,Home Office
+2778,Sud,Consumer
+2779,Sud,Home Office
+2780,Isole,Corporate
+2781,Nord,Home Office
+2782,Isole,Home Office
+2783,Isole,Consumer
+2784,Isole,Corporate
+2785,Centro,Corporate
+2786,Nord,Corporate
+2787,Nord,Corporate
+2788,Sud,Consumer
+2789,Sud,Consumer
+2790,Nord,Consumer
+2791,Sud,Corporate
+2792,Nord,Corporate
+2793,Nord,Consumer
+2794,Isole,Corporate
+2795,Sud,Corporate
+2796,Centro,Consumer
+2797,Isole,Home Office
+2798,Sud,Home Office
+2799,Isole,Home Office
+2800,Sud,Home Office
+2801,Isole,Home Office
+2802,Centro,Consumer
+2803,Isole,Consumer
+2804,Isole,Consumer
+2805,Nord,Home Office
+2806,Isole,Consumer
+2807,Centro,Consumer
+2808,Isole,Home Office
+2809,Isole,Consumer
+2810,Isole,Corporate
+2811,Sud,Corporate
+2812,Nord,Home Office
+2813,Isole,Home Office
+2814,Sud,Home Office
+2815,Centro,Corporate
+2816,Sud,Corporate
+2817,Isole,Corporate
+2818,Sud,Home Office
+2819,Isole,Home Office
+2820,Isole,Home Office
+2821,Isole,Home Office
+2822,Isole,Home Office
+2823,Nord,Corporate
+2824,Sud,Corporate
+2825,Centro,Corporate
+2826,Nord,Corporate
+2827,Nord,Consumer
+2828,Isole,Consumer
+2829,Centro,Corporate
+2830,Sud,Corporate
+2831,Sud,Consumer
+2832,Nord,Corporate
+2833,Sud,Consumer
+2834,Sud,Home Office
+2835,Sud,Consumer
+2836,Centro,Corporate
+2837,Nord,Home Office
+2838,Sud,Corporate
+2839,Isole,Consumer
+2840,Centro,Corporate
+2841,Isole,Corporate
+2842,Isole,Corporate
+2843,Isole,Corporate
+2844,Isole,Corporate
+2845,Isole,Consumer
+2846,Centro,Home Office
+2847,Isole,Consumer
+2848,Sud,Corporate
+2849,Sud,Consumer
+2850,Isole,Home Office
+2851,Sud,Corporate
+2852,Nord,Consumer
+2853,Isole,Home Office
+2854,Isole,Consumer
+2855,Centro,Home Office
+2856,Isole,Corporate
+2857,Centro,Consumer
+2858,Sud,Corporate
+2859,Isole,Consumer
+2860,Centro,Consumer
+2861,Centro,Corporate
+2862,Isole,Corporate
+2863,Isole,Home Office
+2864,Nord,Corporate
+2865,Isole,Corporate
+2866,Sud,Home Office
+2867,Nord,Home Office
+2868,Sud,Home Office
+2869,Nord,Consumer
+2870,Isole,Consumer
+2871,Nord,Corporate
+2872,Sud,Consumer
+2873,Sud,Consumer
+2874,Sud,Corporate
+2875,Isole,Consumer
+2876,Isole,Consumer
+2877,Nord,Consumer
+2878,Sud,Home Office
+2879,Centro,Consumer
+2880,Nord,Home Office
+2881,Nord,Consumer
+2882,Centro,Home Office
+2883,Sud,Home Office
+2884,Nord,Consumer
+2885,Centro,Home Office
+2886,Isole,Consumer
+2887,Centro,Home Office
+2888,Nord,Corporate
+2889,Isole,Corporate
+2890,Isole,Consumer
+2891,Nord,Home Office
+2892,Isole,Corporate
+2893,Sud,Consumer
+2894,Isole,Corporate
+2895,Centro,Corporate
+2896,Nord,Corporate
+2897,Isole,Consumer
+2898,Sud,Home Office
+2899,Isole,Consumer
+2900,Centro,Home Office
+2901,Centro,Home Office
+2902,Centro,Corporate
+2903,Isole,Corporate
+2904,Isole,Consumer
+2905,Sud,Corporate
+2906,Isole,Home Office
+2907,Nord,Corporate
+2908,Nord,Corporate
+2909,Nord,Corporate
+2910,Sud,Corporate
+2911,Isole,Consumer
+2912,Nord,Consumer
+2913,Centro,Corporate
+2914,Isole,Consumer
+2915,Isole,Consumer
+2916,Sud,Consumer
+2917,Sud,Home Office
+2918,Nord,Corporate
+2919,Centro,Consumer
+2920,Isole,Consumer
+2921,Nord,Corporate
+2922,Isole,Home Office
+2923,Isole,Home Office
+2924,Centro,Home Office
+2925,Centro,Corporate
+2926,Isole,Corporate
+2927,Nord,Corporate
+2928,Nord,Home Office
+2929,Sud,Consumer
+2930,Nord,Corporate
+2931,Sud,Consumer
+2932,Isole,Home Office
+2933,Centro,Home Office
+2934,Sud,Home Office
+2935,Centro,Corporate
+2936,Isole,Corporate
+2937,Sud,Home Office
+2938,Isole,Corporate
+2939,Centro,Consumer
+2940,Isole,Home Office
+2941,Centro,Consumer
+2942,Sud,Corporate
+2943,Centro,Consumer
+2944,Sud,Consumer
+2945,Centro,Consumer
+2946,Centro,Home Office
+2947,Isole,Corporate
+2948,Isole,Corporate
+2949,Centro,Corporate
+2950,Centro,Corporate
+2951,Sud,Consumer
+2952,Centro,Corporate
+2953,Sud,Consumer
+2954,Sud,Corporate
+2955,Sud,Home Office
+2956,Sud,Corporate
+2957,Centro,Corporate
+2958,Sud,Home Office
+2959,Sud,Corporate
+2960,Centro,Consumer
+2961,Centro,Corporate
+2962,Centro,Consumer
+2963,Centro,Corporate
+2964,Sud,Home Office
+2965,Nord,Home Office
+2966,Isole,Corporate
+2967,Sud,Home Office
+2968,Nord,Consumer
+2969,Sud,Consumer
+2970,Isole,Consumer
+2971,Sud,Corporate
+2972,Isole,Corporate
+2973,Sud,Home Office
+2974,Isole,Consumer
+2975,Nord,Consumer
+2976,Isole,Corporate
+2977,Centro,Home Office
+2978,Isole,Corporate
+2979,Isole,Home Office
+2980,Isole,Home Office
+2981,Nord,Consumer
+2982,Isole,Consumer
+2983,Nord,Consumer
+2984,Sud,Corporate
+2985,Isole,Corporate
+2986,Sud,Home Office
+2987,Nord,Home Office
+2988,Nord,Home Office
+2989,Isole,Corporate
+2990,Centro,Corporate
+2991,Sud,Home Office
+2992,Isole,Consumer
+2993,Centro,Consumer
+2994,Sud,Corporate
+2995,Nord,Corporate
+2996,Isole,Home Office
+2997,Sud,Home Office
+2998,Isole,Home Office
+2999,Nord,Corporate
+3000,Sud,Consumer
+3001,Nord,Consumer
+3002,Isole,Home Office
+3003,Sud,Corporate
+3004,Nord,Consumer
+3005,Isole,Home Office
+3006,Centro,Home Office
+3007,Sud,Home Office
+3008,Nord,Consumer
+3009,Isole,Corporate
+3010,Centro,Consumer
+3011,Sud,Home Office
+3012,Sud,Consumer
+3013,Centro,Home Office
+3014,Sud,Consumer
+3015,Isole,Consumer
+3016,Isole,Corporate
+3017,Centro,Home Office
+3018,Isole,Home Office
+3019,Sud,Home Office
+3020,Isole,Consumer
+3021,Centro,Home Office
+3022,Isole,Home Office
+3023,Centro,Consumer
+3024,Nord,Consumer
+3025,Centro,Consumer
+3026,Nord,Corporate
+3027,Isole,Corporate
+3028,Nord,Corporate
+3029,Isole,Consumer
+3030,Nord,Corporate
+3031,Sud,Consumer
+3032,Sud,Corporate
+3033,Centro,Consumer
+3034,Centro,Consumer
+3035,Isole,Consumer
+3036,Centro,Home Office
+3037,Centro,Corporate
+3038,Centro,Corporate
+3039,Nord,Corporate
+3040,Centro,Corporate
+3041,Nord,Home Office
+3042,Isole,Corporate
+3043,Sud,Consumer
+3044,Sud,Corporate
+3045,Isole,Home Office
+3046,Sud,Home Office
+3047,Nord,Home Office
+3048,Sud,Consumer
+3049,Nord,Corporate
+3050,Nord,Consumer
+3051,Nord,Home Office
+3052,Sud,Consumer
+3053,Sud,Consumer
+3054,Nord,Home Office
+3055,Centro,Home Office
+3056,Sud,Consumer
+3057,Nord,Home Office
+3058,Sud,Corporate
+3059,Sud,Consumer
+3060,Centro,Home Office
+3061,Centro,Consumer
+3062,Nord,Consumer
+3063,Isole,Consumer
+3064,Sud,Consumer
+3065,Isole,Consumer
+3066,Nord,Consumer
+3067,Centro,Corporate
+3068,Sud,Consumer
+3069,Isole,Corporate
+3070,Nord,Home Office
+3071,Nord,Home Office
+3072,Isole,Corporate
+3073,Centro,Consumer
+3074,Centro,Consumer
+3075,Sud,Home Office
+3076,Centro,Corporate
+3077,Centro,Home Office
+3078,Nord,Corporate
+3079,Sud,Home Office
+3080,Sud,Corporate
+3081,Isole,Consumer
+3082,Centro,Home Office
+3083,Nord,Corporate
+3084,Isole,Consumer
+3085,Nord,Corporate
+3086,Centro,Home Office
+3087,Sud,Home Office
+3088,Isole,Corporate
+3089,Nord,Corporate
+3090,Centro,Corporate
+3091,Isole,Corporate
+3092,Nord,Home Office
+3093,Centro,Consumer
+3094,Nord,Home Office
+3095,Nord,Consumer
+3096,Centro,Corporate
+3097,Nord,Consumer
+3098,Isole,Consumer
+3099,Isole,Home Office
+3100,Centro,Home Office
+3101,Nord,Corporate
+3102,Centro,Home Office
+3103,Centro,Home Office
+3104,Sud,Home Office
+3105,Centro,Home Office
+3106,Isole,Consumer
+3107,Sud,Corporate
+3108,Isole,Consumer
+3109,Sud,Consumer
+3110,Sud,Consumer
+3111,Nord,Consumer
+3112,Nord,Corporate
+3113,Nord,Corporate
+3114,Centro,Corporate
+3115,Sud,Corporate
+3116,Nord,Corporate
+3117,Centro,Corporate
+3118,Centro,Home Office
+3119,Nord,Home Office
+3120,Isole,Corporate
+3121,Centro,Corporate
+3122,Centro,Corporate
+3123,Centro,Consumer
+3124,Isole,Home Office
+3125,Nord,Home Office
+3126,Sud,Home Office
+3127,Nord,Consumer
+3128,Sud,Home Office
+3129,Isole,Corporate
+3130,Isole,Consumer
+3131,Nord,Corporate
+3132,Centro,Consumer
+3133,Centro,Corporate
+3134,Nord,Corporate
+3135,Isole,Consumer
+3136,Sud,Corporate
+3137,Sud,Consumer
+3138,Nord,Consumer
+3139,Sud,Corporate
+3140,Isole,Consumer
+3141,Nord,Home Office
+3142,Sud,Home Office
+3143,Sud,Consumer
+3144,Centro,Corporate
+3145,Nord,Corporate
+3146,Centro,Home Office
+3147,Centro,Corporate
+3148,Nord,Consumer
+3149,Isole,Home Office
+3150,Sud,Home Office
+3151,Centro,Home Office
+3152,Isole,Corporate
+3153,Sud,Consumer
+3154,Nord,Home Office
+3155,Centro,Home Office
+3156,Centro,Corporate
+3157,Sud,Home Office
+3158,Centro,Corporate
+3159,Isole,Home Office
+3160,Sud,Consumer
+3161,Centro,Home Office
+3162,Centro,Home Office
+3163,Centro,Consumer
+3164,Sud,Consumer
+3165,Nord,Home Office
+3166,Centro,Home Office
+3167,Centro,Corporate
+3168,Centro,Home Office
+3169,Isole,Consumer
+3170,Centro,Home Office
+3171,Nord,Corporate
+3172,Centro,Corporate
+3173,Isole,Home Office
+3174,Sud,Consumer
+3175,Nord,Home Office
+3176,Nord,Home Office
+3177,Sud,Corporate
+3178,Nord,Consumer
+3179,Sud,Home Office
+3180,Centro,Consumer
+3181,Nord,Home Office
+3182,Centro,Corporate
+3183,Nord,Consumer
+3184,Centro,Corporate
+3185,Centro,Home Office
+3186,Sud,Home Office
+3187,Nord,Consumer
+3188,Nord,Corporate
+3189,Nord,Home Office
+3190,Sud,Home Office
+3191,Sud,Consumer
+3192,Sud,Consumer
+3193,Nord,Home Office
+3194,Centro,Home Office
+3195,Nord,Home Office
+3196,Isole,Home Office
+3197,Sud,Corporate
+3198,Sud,Home Office
+3199,Nord,Corporate
+3200,Nord,Consumer
+3201,Sud,Home Office
+3202,Centro,Home Office
+3203,Centro,Consumer
+3204,Nord,Home Office
+3205,Centro,Consumer
+3206,Nord,Home Office
+3207,Sud,Home Office
+3208,Nord,Home Office
+3209,Nord,Home Office
+3210,Nord,Corporate
+3211,Centro,Consumer
+3212,Nord,Corporate
+3213,Isole,Consumer
+3214,Nord,Home Office
+3215,Centro,Consumer
+3216,Nord,Consumer
+3217,Nord,Consumer
+3218,Nord,Consumer
+3219,Nord,Consumer
+3220,Nord,Home Office
+3221,Isole,Home Office
+3222,Centro,Consumer
+3223,Nord,Home Office
+3224,Isole,Corporate
+3225,Centro,Home Office
+3226,Centro,Home Office
+3227,Nord,Corporate
+3228,Isole,Corporate
+3229,Isole,Corporate
+3230,Sud,Home Office
+3231,Nord,Corporate
+3232,Isole,Home Office
+3233,Centro,Home Office
+3234,Sud,Consumer
+3235,Nord,Home Office
+3236,Nord,Corporate
+3237,Isole,Corporate
+3238,Isole,Home Office
+3239,Sud,Consumer
+3240,Sud,Corporate
+3241,Sud,Corporate
+3242,Isole,Corporate
+3243,Isole,Home Office
+3244,Centro,Home Office
+3245,Nord,Home Office
+3246,Centro,Corporate
+3247,Sud,Corporate
+3248,Isole,Consumer
+3249,Isole,Corporate
+3250,Centro,Home Office
+3251,Centro,Home Office
+3252,Sud,Home Office
+3253,Nord,Corporate
+3254,Isole,Consumer
+3255,Sud,Home Office
+3256,Centro,Corporate
+3257,Centro,Consumer
+3258,Sud,Consumer
+3259,Centro,Consumer
+3260,Isole,Corporate
+3261,Isole,Home Office
+3262,Centro,Home Office
+3263,Nord,Corporate
+3264,Isole,Corporate
+3265,Nord,Home Office
+3266,Centro,Home Office
+3267,Centro,Home Office
+3268,Sud,Corporate
+3269,Nord,Home Office
+3270,Isole,Corporate
+3271,Nord,Consumer
+3272,Nord,Consumer
+3273,Isole,Home Office
+3274,Nord,Home Office
+3275,Nord,Corporate
+3276,Nord,Consumer
+3277,Centro,Home Office
+3278,Centro,Home Office
+3279,Sud,Consumer
+3280,Nord,Home Office
+3281,Centro,Home Office
+3282,Nord,Home Office
+3283,Sud,Corporate
+3284,Sud,Consumer
+3285,Isole,Home Office
+3286,Sud,Consumer
+3287,Centro,Home Office
+3288,Sud,Corporate
+3289,Centro,Home Office
+3290,Centro,Consumer
+3291,Sud,Consumer
+3292,Nord,Consumer
+3293,Sud,Home Office
+3294,Sud,Home Office
+3295,Isole,Consumer
+3296,Isole,Home Office
+3297,Nord,Consumer
+3298,Isole,Consumer
+3299,Nord,Corporate
+3300,Isole,Home Office
+3301,Sud,Consumer
+3302,Nord,Home Office
+3303,Sud,Corporate
+3304,Isole,Consumer
+3305,Sud,Home Office
+3306,Isole,Consumer
+3307,Sud,Corporate
+3308,Isole,Consumer
+3309,Centro,Home Office
+3310,Centro,Corporate
+3311,Centro,Consumer
+3312,Isole,Corporate
+3313,Centro,Consumer
+3314,Isole,Home Office
+3315,Sud,Home Office
+3316,Isole,Home Office
+3317,Nord,Home Office
+3318,Nord,Consumer
+3319,Centro,Home Office
+3320,Nord,Consumer
+3321,Sud,Corporate
+3322,Isole,Consumer
+3323,Isole,Corporate
+3324,Centro,Corporate
+3325,Nord,Consumer
+3326,Sud,Corporate
+3327,Centro,Corporate
+3328,Isole,Consumer
+3329,Nord,Corporate
+3330,Nord,Corporate
+3331,Sud,Consumer
+3332,Isole,Consumer
+3333,Sud,Home Office
+3334,Isole,Home Office
+3335,Isole,Home Office
+3336,Sud,Corporate
+3337,Sud,Consumer
+3338,Nord,Home Office
+3339,Sud,Consumer
+3340,Centro,Corporate
+3341,Nord,Home Office
+3342,Centro,Consumer
+3343,Sud,Consumer
+3344,Sud,Consumer
+3345,Sud,Home Office
+3346,Nord,Consumer
+3347,Centro,Home Office
+3348,Nord,Consumer
+3349,Nord,Corporate
+3350,Centro,Consumer
+3351,Isole,Home Office
+3352,Centro,Corporate
+3353,Centro,Home Office
+3354,Isole,Consumer
+3355,Centro,Consumer
+3356,Sud,Home Office
+3357,Isole,Consumer
+3358,Nord,Corporate
+3359,Nord,Consumer
+3360,Centro,Consumer
+3361,Sud,Consumer
+3362,Centro,Corporate
+3363,Nord,Consumer
+3364,Nord,Home Office
+3365,Sud,Home Office
+3366,Nord,Home Office
+3367,Centro,Home Office
+3368,Isole,Home Office
+3369,Sud,Home Office
+3370,Nord,Home Office
+3371,Nord,Home Office
+3372,Nord,Corporate
+3373,Sud,Corporate
+3374,Isole,Corporate
+3375,Centro,Consumer
+3376,Nord,Consumer
+3377,Centro,Corporate
+3378,Sud,Home Office
+3379,Nord,Corporate
+3380,Centro,Corporate
+3381,Isole,Consumer
+3382,Nord,Home Office
+3383,Sud,Consumer
+3384,Nord,Corporate
+3385,Sud,Consumer
+3386,Isole,Home Office
+3387,Nord,Consumer
+3388,Isole,Consumer
+3389,Isole,Corporate
+3390,Sud,Corporate
+3391,Sud,Corporate
+3392,Sud,Consumer
+3393,Centro,Home Office
+3394,Centro,Corporate
+3395,Centro,Home Office
+3396,Centro,Consumer
+3397,Sud,Home Office
+3398,Nord,Corporate
+3399,Nord,Consumer
+3400,Centro,Corporate
+3401,Sud,Consumer
+3402,Sud,Corporate
+3403,Nord,Home Office
+3404,Nord,Consumer
+3405,Isole,Consumer
+3406,Nord,Home Office
+3407,Nord,Home Office
+3408,Sud,Home Office
+3409,Nord,Consumer
+3410,Centro,Home Office
+3411,Sud,Home Office
+3412,Nord,Corporate
+3413,Nord,Consumer
+3414,Isole,Consumer
+3415,Centro,Corporate
+3416,Isole,Corporate
+3417,Nord,Corporate
+3418,Isole,Corporate
+3419,Centro,Corporate
+3420,Sud,Consumer
+3421,Isole,Home Office
+3422,Isole,Home Office
+3423,Nord,Consumer
+3424,Centro,Corporate
+3425,Isole,Home Office
+3426,Centro,Consumer
+3427,Centro,Home Office
+3428,Centro,Consumer
+3429,Nord,Consumer
+3430,Centro,Consumer
+3431,Centro,Home Office
+3432,Nord,Corporate
+3433,Isole,Consumer
+3434,Nord,Consumer
+3435,Centro,Consumer
+3436,Nord,Corporate
+3437,Isole,Corporate
+3438,Sud,Home Office
+3439,Nord,Corporate
+3440,Nord,Corporate
+3441,Isole,Home Office
+3442,Centro,Corporate
+3443,Nord,Consumer
+3444,Centro,Corporate
+3445,Centro,Consumer
+3446,Nord,Corporate
+3447,Nord,Consumer
+3448,Centro,Corporate
+3449,Centro,Corporate
+3450,Isole,Corporate
+3451,Centro,Home Office
+3452,Sud,Consumer
+3453,Isole,Home Office
+3454,Sud,Corporate
+3455,Nord,Corporate
+3456,Isole,Consumer
+3457,Centro,Consumer
+3458,Isole,Home Office
+3459,Sud,Consumer
+3460,Isole,Corporate
+3461,Sud,Corporate
+3462,Nord,Home Office
+3463,Centro,Corporate
+3464,Sud,Consumer
+3465,Nord,Consumer
+3466,Isole,Corporate
+3467,Nord,Consumer
+3468,Isole,Corporate
+3469,Sud,Home Office
+3470,Sud,Corporate
+3471,Nord,Consumer
+3472,Nord,Corporate
+3473,Sud,Corporate
+3474,Centro,Consumer
+3475,Centro,Home Office
+3476,Isole,Home Office
+3477,Isole,Home Office
+3478,Nord,Corporate
+3479,Nord,Corporate
+3480,Nord,Home Office
+3481,Sud,Corporate
+3482,Isole,Home Office
+3483,Sud,Consumer
+3484,Nord,Consumer
+3485,Nord,Consumer
+3486,Nord,Consumer
+3487,Nord,Home Office
+3488,Centro,Home Office
+3489,Nord,Home Office
+3490,Centro,Home Office
+3491,Centro,Corporate
+3492,Centro,Home Office
+3493,Sud,Home Office
+3494,Nord,Home Office
+3495,Centro,Home Office
+3496,Nord,Home Office
+3497,Nord,Corporate
+3498,Sud,Corporate
+3499,Sud,Consumer
+3500,Nord,Corporate
+3501,Nord,Home Office
+3502,Centro,Home Office
+3503,Isole,Home Office
+3504,Centro,Consumer
+3505,Isole,Consumer
+3506,Sud,Home Office
+3507,Isole,Consumer
+3508,Sud,Consumer
+3509,Centro,Home Office
+3510,Centro,Home Office
+3511,Nord,Consumer
+3512,Nord,Corporate
+3513,Sud,Home Office
+3514,Nord,Corporate
+3515,Nord,Consumer
+3516,Nord,Corporate
+3517,Centro,Consumer
+3518,Nord,Home Office
+3519,Nord,Consumer
+3520,Nord,Home Office
+3521,Sud,Home Office
+3522,Centro,Consumer
+3523,Centro,Home Office
+3524,Sud,Home Office
+3525,Centro,Corporate
+3526,Sud,Home Office
+3527,Sud,Home Office
+3528,Sud,Corporate
+3529,Sud,Corporate
+3530,Nord,Consumer
+3531,Nord,Consumer
+3532,Sud,Home Office
+3533,Centro,Consumer
+3534,Nord,Consumer
+3535,Sud,Consumer
+3536,Centro,Consumer
+3537,Sud,Consumer
+3538,Isole,Corporate
+3539,Isole,Home Office
+3540,Nord,Consumer
+3541,Centro,Home Office
+3542,Centro,Home Office
+3543,Centro,Consumer
+3544,Nord,Corporate
+3545,Nord,Home Office
+3546,Nord,Home Office
+3547,Centro,Consumer
+3548,Centro,Consumer
+3549,Nord,Consumer
+3550,Isole,Corporate
+3551,Sud,Consumer
+3552,Isole,Home Office
+3553,Isole,Consumer
+3554,Isole,Home Office
+3555,Isole,Home Office
+3556,Isole,Home Office
+3557,Centro,Corporate
+3558,Nord,Home Office
+3559,Nord,Corporate
+3560,Isole,Home Office
+3561,Nord,Home Office
+3562,Nord,Home Office
+3563,Nord,Corporate
+3564,Isole,Corporate
+3565,Centro,Consumer
+3566,Isole,Consumer
+3567,Sud,Home Office
+3568,Sud,Consumer
+3569,Isole,Consumer
+3570,Nord,Home Office
+3571,Centro,Consumer
+3572,Nord,Home Office
+3573,Sud,Home Office
+3574,Nord,Corporate
+3575,Centro,Home Office
+3576,Centro,Consumer
+3577,Sud,Home Office
+3578,Isole,Corporate
+3579,Centro,Corporate
+3580,Centro,Home Office
+3581,Centro,Corporate
+3582,Isole,Home Office
+3583,Sud,Consumer
+3584,Nord,Corporate
+3585,Centro,Consumer
+3586,Centro,Corporate
+3587,Sud,Corporate
+3588,Centro,Home Office
+3589,Centro,Consumer
+3590,Isole,Corporate
+3591,Sud,Corporate
+3592,Nord,Consumer
+3593,Sud,Home Office
+3594,Isole,Corporate
+3595,Sud,Corporate
+3596,Centro,Corporate
+3597,Sud,Home Office
+3598,Centro,Home Office
+3599,Centro,Consumer
+3600,Isole,Home Office
+3601,Nord,Corporate
+3602,Nord,Home Office
+3603,Isole,Corporate
+3604,Sud,Corporate
+3605,Sud,Consumer
+3606,Centro,Consumer
+3607,Sud,Consumer
+3608,Isole,Corporate
+3609,Nord,Home Office
+3610,Nord,Home Office
+3611,Nord,Corporate
+3612,Isole,Home Office
+3613,Sud,Consumer
+3614,Isole,Home Office
+3615,Isole,Corporate
+3616,Nord,Consumer
+3617,Isole,Home Office
+3618,Centro,Consumer
+3619,Sud,Consumer
+3620,Centro,Corporate
+3621,Sud,Home Office
+3622,Centro,Consumer
+3623,Isole,Corporate
+3624,Centro,Home Office
+3625,Nord,Corporate
+3626,Centro,Consumer
+3627,Sud,Consumer
+3628,Sud,Corporate
+3629,Nord,Consumer
+3630,Sud,Home Office
+3631,Isole,Corporate
+3632,Isole,Home Office
+3633,Sud,Home Office
+3634,Sud,Consumer
+3635,Isole,Consumer
+3636,Nord,Consumer
+3637,Sud,Consumer
+3638,Nord,Consumer
+3639,Sud,Consumer
+3640,Isole,Home Office
+3641,Sud,Corporate
+3642,Isole,Corporate
+3643,Nord,Home Office
+3644,Nord,Corporate
+3645,Isole,Consumer
+3646,Sud,Home Office
+3647,Centro,Consumer
+3648,Sud,Corporate
+3649,Centro,Consumer
+3650,Isole,Corporate
+3651,Nord,Home Office
+3652,Centro,Consumer
+3653,Nord,Home Office
+3654,Centro,Corporate
+3655,Sud,Corporate
+3656,Isole,Home Office
+3657,Centro,Consumer
+3658,Centro,Corporate
+3659,Nord,Corporate
+3660,Isole,Consumer
+3661,Nord,Corporate
+3662,Nord,Consumer
+3663,Nord,Consumer
+3664,Sud,Corporate
+3665,Sud,Home Office
+3666,Nord,Corporate
+3667,Centro,Home Office
+3668,Nord,Corporate
+3669,Nord,Home Office
+3670,Centro,Consumer
+3671,Isole,Home Office
+3672,Centro,Consumer
+3673,Nord,Corporate
+3674,Sud,Corporate
+3675,Nord,Corporate
+3676,Nord,Home Office
+3677,Isole,Corporate
+3678,Centro,Home Office
+3679,Sud,Home Office
+3680,Centro,Consumer
+3681,Nord,Consumer
+3682,Centro,Corporate
+3683,Sud,Consumer
+3684,Nord,Home Office
+3685,Nord,Consumer
+3686,Nord,Home Office
+3687,Centro,Home Office
+3688,Centro,Home Office
+3689,Nord,Corporate
+3690,Isole,Home Office
+3691,Nord,Home Office
+3692,Nord,Home Office
+3693,Centro,Consumer
+3694,Centro,Consumer
+3695,Isole,Consumer
+3696,Centro,Consumer
+3697,Isole,Corporate
+3698,Centro,Consumer
+3699,Isole,Home Office
+3700,Centro,Consumer
+3701,Isole,Corporate
+3702,Centro,Corporate
+3703,Isole,Home Office
+3704,Nord,Home Office
+3705,Centro,Home Office
+3706,Sud,Consumer
+3707,Centro,Home Office
+3708,Centro,Home Office
+3709,Nord,Consumer
+3710,Nord,Home Office
+3711,Centro,Home Office
+3712,Centro,Corporate
+3713,Isole,Corporate
+3714,Nord,Consumer
+3715,Sud,Home Office
+3716,Sud,Corporate
+3717,Sud,Consumer
+3718,Sud,Consumer
+3719,Nord,Corporate
+3720,Nord,Corporate
+3721,Nord,Consumer
+3722,Sud,Home Office
+3723,Nord,Consumer
+3724,Isole,Corporate
+3725,Isole,Corporate
+3726,Centro,Consumer
+3727,Sud,Corporate
+3728,Sud,Home Office
+3729,Isole,Consumer
+3730,Sud,Corporate
+3731,Nord,Corporate
+3732,Sud,Corporate
+3733,Isole,Corporate
+3734,Nord,Corporate
+3735,Sud,Home Office
+3736,Nord,Consumer
+3737,Nord,Home Office
+3738,Nord,Consumer
+3739,Isole,Home Office
+3740,Sud,Home Office
+3741,Sud,Consumer
+3742,Centro,Corporate
+3743,Sud,Consumer
+3744,Nord,Home Office
+3745,Nord,Corporate
+3746,Nord,Consumer
+3747,Nord,Consumer
+3748,Nord,Consumer
+3749,Centro,Consumer
+3750,Centro,Corporate
+3751,Isole,Home Office
+3752,Nord,Consumer
+3753,Sud,Home Office
+3754,Isole,Corporate
+3755,Sud,Corporate
+3756,Sud,Consumer
+3757,Isole,Consumer
+3758,Nord,Corporate
+3759,Isole,Corporate
+3760,Nord,Corporate
+3761,Sud,Home Office
+3762,Centro,Home Office
+3763,Sud,Home Office
+3764,Sud,Corporate
+3765,Sud,Home Office
+3766,Nord,Home Office
+3767,Centro,Home Office
+3768,Isole,Consumer
+3769,Centro,Consumer
+3770,Sud,Consumer
+3771,Isole,Consumer
+3772,Nord,Corporate
+3773,Nord,Corporate
+3774,Centro,Corporate
+3775,Nord,Consumer
+3776,Sud,Consumer
+3777,Isole,Home Office
+3778,Isole,Home Office
+3779,Sud,Corporate
+3780,Isole,Corporate
+3781,Isole,Consumer
+3782,Sud,Corporate
+3783,Centro,Home Office
+3784,Centro,Home Office
+3785,Sud,Home Office
+3786,Nord,Consumer
+3787,Isole,Corporate
+3788,Nord,Consumer
+3789,Isole,Corporate
+3790,Nord,Consumer
+3791,Isole,Home Office
+3792,Isole,Corporate
+3793,Centro,Home Office
+3794,Sud,Consumer
+3795,Nord,Consumer
+3796,Sud,Corporate
+3797,Isole,Corporate
+3798,Sud,Consumer
+3799,Sud,Corporate
+3800,Nord,Consumer
+3801,Isole,Consumer
+3802,Isole,Consumer
+3803,Sud,Home Office
+3804,Sud,Consumer
+3805,Isole,Consumer
+3806,Sud,Home Office
+3807,Nord,Consumer
+3808,Sud,Consumer
+3809,Sud,Corporate
+3810,Centro,Consumer
+3811,Nord,Corporate
+3812,Isole,Consumer
+3813,Isole,Home Office
+3814,Centro,Home Office
+3815,Sud,Consumer
+3816,Centro,Consumer
+3817,Isole,Consumer
+3818,Centro,Corporate
+3819,Sud,Consumer
+3820,Centro,Consumer
+3821,Centro,Consumer
+3822,Isole,Home Office
+3823,Sud,Home Office
+3824,Isole,Consumer
+3825,Centro,Consumer
+3826,Centro,Home Office
+3827,Nord,Home Office
+3828,Centro,Consumer
+3829,Centro,Consumer
+3830,Centro,Consumer
+3831,Nord,Corporate
+3832,Nord,Home Office
+3833,Isole,Corporate
+3834,Isole,Home Office
+3835,Centro,Home Office
+3836,Nord,Home Office
+3837,Isole,Home Office
+3838,Sud,Home Office
+3839,Centro,Home Office
+3840,Isole,Corporate
+3841,Nord,Corporate
+3842,Sud,Corporate
+3843,Nord,Consumer
+3844,Nord,Home Office
+3845,Centro,Consumer
+3846,Isole,Home Office
+3847,Centro,Corporate
+3848,Centro,Consumer
+3849,Nord,Corporate
+3850,Isole,Home Office
+3851,Sud,Consumer
+3852,Sud,Corporate
+3853,Isole,Home Office
+3854,Isole,Corporate
+3855,Sud,Home Office
+3856,Nord,Consumer
+3857,Sud,Home Office
+3858,Isole,Home Office
+3859,Centro,Corporate
+3860,Centro,Consumer
+3861,Nord,Home Office
+3862,Isole,Consumer
+3863,Isole,Corporate
+3864,Nord,Home Office
+3865,Centro,Home Office
+3866,Nord,Home Office
+3867,Sud,Consumer
+3868,Sud,Home Office
+3869,Centro,Corporate
+3870,Nord,Corporate
+3871,Sud,Home Office
+3872,Nord,Corporate
+3873,Nord,Home Office
+3874,Centro,Home Office
+3875,Isole,Corporate
+3876,Centro,Corporate
+3877,Sud,Consumer
+3878,Centro,Home Office
+3879,Centro,Home Office
+3880,Centro,Home Office
+3881,Isole,Corporate
+3882,Centro,Consumer
+3883,Centro,Home Office
+3884,Isole,Corporate
+3885,Centro,Consumer
+3886,Nord,Home Office
+3887,Sud,Consumer
+3888,Centro,Corporate
+3889,Isole,Consumer
+3890,Sud,Consumer
+3891,Sud,Home Office
+3892,Isole,Consumer
+3893,Centro,Consumer
+3894,Isole,Consumer
+3895,Isole,Consumer
+3896,Sud,Consumer
+3897,Isole,Consumer
+3898,Centro,Home Office
+3899,Isole,Corporate
+3900,Sud,Consumer
+3901,Nord,Corporate
+3902,Nord,Corporate
+3903,Centro,Corporate
+3904,Centro,Corporate
+3905,Sud,Consumer
+3906,Nord,Home Office
+3907,Sud,Home Office
+3908,Centro,Consumer
+3909,Nord,Corporate
+3910,Isole,Consumer
+3911,Nord,Home Office
+3912,Centro,Home Office
+3913,Centro,Consumer
+3914,Sud,Home Office
+3915,Sud,Corporate
+3916,Nord,Home Office
+3917,Centro,Consumer
+3918,Nord,Consumer
+3919,Sud,Consumer
+3920,Sud,Consumer
+3921,Centro,Home Office
+3922,Nord,Corporate
+3923,Centro,Home Office
+3924,Sud,Consumer
+3925,Nord,Corporate
+3926,Isole,Consumer
+3927,Isole,Consumer
+3928,Centro,Corporate
+3929,Sud,Consumer
+3930,Isole,Corporate
+3931,Isole,Consumer
+3932,Sud,Corporate
+3933,Isole,Home Office
+3934,Nord,Home Office
+3935,Nord,Home Office
+3936,Sud,Corporate
+3937,Isole,Home Office
+3938,Sud,Corporate
+3939,Isole,Corporate
+3940,Nord,Consumer
+3941,Isole,Corporate
+3942,Sud,Consumer
+3943,Nord,Home Office
+3944,Isole,Consumer
+3945,Sud,Consumer
+3946,Sud,Consumer
+3947,Nord,Consumer
+3948,Isole,Consumer
+3949,Nord,Consumer
+3950,Isole,Corporate
+3951,Nord,Home Office
+3952,Isole,Consumer
+3953,Isole,Home Office
+3954,Isole,Home Office
+3955,Sud,Consumer
+3956,Sud,Consumer
+3957,Isole,Home Office
+3958,Isole,Corporate
+3959,Centro,Corporate
+3960,Sud,Home Office
+3961,Nord,Consumer
+3962,Nord,Corporate
+3963,Isole,Corporate
+3964,Sud,Home Office
+3965,Nord,Corporate
+3966,Sud,Corporate
+3967,Centro,Consumer
+3968,Sud,Corporate
+3969,Nord,Corporate
+3970,Sud,Corporate
+3971,Sud,Home Office
+3972,Nord,Consumer
+3973,Nord,Consumer
+3974,Sud,Home Office
+3975,Sud,Consumer
+3976,Sud,Home Office
+3977,Centro,Corporate
+3978,Isole,Consumer
+3979,Centro,Corporate
+3980,Isole,Corporate
+3981,Isole,Home Office
+3982,Nord,Home Office
+3983,Centro,Consumer
+3984,Sud,Corporate
+3985,Isole,Home Office
+3986,Sud,Corporate
+3987,Centro,Corporate
+3988,Centro,Consumer
+3989,Centro,Home Office
+3990,Sud,Corporate
+3991,Isole,Consumer
+3992,Isole,Corporate
+3993,Isole,Consumer
+3994,Isole,Home Office
+3995,Nord,Consumer
+3996,Sud,Corporate
+3997,Nord,Consumer
+3998,Centro,Home Office
+3999,Sud,Home Office
+4000,Isole,Corporate
+4001,Isole,Corporate
+4002,Nord,Corporate
+4003,Sud,Home Office
+4004,Centro,Consumer
+4005,Centro,Corporate
+4006,Nord,Home Office
+4007,Isole,Consumer
+4008,Centro,Consumer
+4009,Nord,Home Office
+4010,Isole,Home Office
+4011,Nord,Home Office
+4012,Sud,Home Office
+4013,Sud,Corporate
+4014,Sud,Home Office
+4015,Sud,Corporate
+4016,Sud,Home Office
+4017,Isole,Home Office
+4018,Centro,Home Office
+4019,Nord,Home Office
+4020,Centro,Home Office
+4021,Sud,Home Office
+4022,Nord,Home Office
+4023,Sud,Corporate
+4024,Nord,Consumer
+4025,Nord,Consumer
+4026,Sud,Corporate
+4027,Nord,Home Office
+4028,Sud,Consumer
+4029,Sud,Home Office
+4030,Centro,Corporate
+4031,Sud,Corporate
+4032,Nord,Home Office
+4033,Sud,Home Office
+4034,Isole,Corporate
+4035,Sud,Corporate
+4036,Nord,Consumer
+4037,Nord,Home Office
+4038,Sud,Consumer
+4039,Isole,Home Office
+4040,Nord,Corporate
+4041,Centro,Corporate
+4042,Isole,Consumer
+4043,Sud,Consumer
+4044,Isole,Consumer
+4045,Centro,Home Office
+4046,Isole,Corporate
+4047,Isole,Corporate
+4048,Isole,Consumer
+4049,Centro,Home Office
+4050,Sud,Consumer
+4051,Nord,Corporate
+4052,Nord,Home Office
+4053,Nord,Corporate
+4054,Isole,Corporate
+4055,Sud,Home Office
+4056,Nord,Corporate
+4057,Isole,Corporate
+4058,Sud,Corporate
+4059,Sud,Home Office
+4060,Isole,Consumer
+4061,Centro,Consumer
+4062,Nord,Consumer
+4063,Isole,Home Office
+4064,Nord,Consumer
+4065,Isole,Corporate
+4066,Nord,Consumer
+4067,Isole,Home Office
+4068,Centro,Consumer
+4069,Centro,Home Office
+4070,Sud,Consumer
+4071,Centro,Home Office
+4072,Isole,Consumer
+4073,Centro,Consumer
+4074,Nord,Home Office
+4075,Centro,Home Office
+4076,Nord,Corporate
+4077,Nord,Corporate
+4078,Sud,Home Office
+4079,Centro,Home Office
+4080,Nord,Corporate
+4081,Sud,Consumer
+4082,Isole,Consumer
+4083,Centro,Corporate
+4084,Isole,Home Office
+4085,Centro,Corporate
+4086,Isole,Consumer
+4087,Centro,Corporate
+4088,Centro,Corporate
+4089,Sud,Home Office
+4090,Nord,Home Office
+4091,Centro,Corporate
+4092,Isole,Corporate
+4093,Nord,Home Office
+4094,Nord,Consumer
+4095,Centro,Corporate
+4096,Isole,Corporate
+4097,Nord,Corporate
+4098,Isole,Consumer
+4099,Sud,Consumer
+4100,Nord,Corporate
+4101,Nord,Corporate
+4102,Isole,Consumer
+4103,Nord,Consumer
+4104,Nord,Consumer
+4105,Isole,Home Office
+4106,Isole,Consumer
+4107,Centro,Home Office
+4108,Sud,Corporate
+4109,Centro,Corporate
+4110,Centro,Home Office
+4111,Nord,Consumer
+4112,Sud,Consumer
+4113,Sud,Corporate
+4114,Nord,Consumer
+4115,Centro,Consumer
+4116,Sud,Home Office
+4117,Nord,Corporate
+4118,Centro,Consumer
+4119,Sud,Consumer
+4120,Isole,Home Office
+4121,Centro,Consumer
+4122,Centro,Consumer
+4123,Centro,Consumer
+4124,Sud,Home Office
+4125,Isole,Consumer
+4126,Isole,Home Office
+4127,Centro,Consumer
+4128,Nord,Corporate
+4129,Nord,Home Office
+4130,Centro,Corporate
+4131,Isole,Corporate
+4132,Nord,Consumer
+4133,Isole,Corporate
+4134,Centro,Corporate
+4135,Sud,Consumer
+4136,Sud,Home Office
+4137,Nord,Home Office
+4138,Centro,Home Office
+4139,Sud,Corporate
+4140,Sud,Corporate
+4141,Sud,Home Office
+4142,Sud,Consumer
+4143,Nord,Home Office
+4144,Nord,Corporate
+4145,Isole,Home Office
+4146,Isole,Corporate
+4147,Isole,Corporate
+4148,Isole,Consumer
+4149,Isole,Corporate
+4150,Nord,Consumer
+4151,Isole,Consumer
+4152,Centro,Consumer
+4153,Sud,Corporate
+4154,Isole,Home Office
+4155,Isole,Home Office
+4156,Centro,Home Office
+4157,Nord,Consumer
+4158,Isole,Consumer
+4159,Isole,Corporate
+4160,Nord,Consumer
+4161,Sud,Consumer
+4162,Sud,Home Office
+4163,Centro,Consumer
+4164,Nord,Corporate
+4165,Nord,Home Office
+4166,Nord,Home Office
+4167,Nord,Corporate
+4168,Nord,Consumer
+4169,Centro,Corporate
+4170,Isole,Home Office
+4171,Centro,Home Office
+4172,Centro,Corporate
+4173,Sud,Corporate
+4174,Isole,Corporate
+4175,Sud,Corporate
+4176,Nord,Corporate
+4177,Isole,Corporate
+4178,Nord,Home Office
+4179,Centro,Corporate
+4180,Centro,Home Office
+4181,Nord,Corporate
+4182,Nord,Consumer
+4183,Isole,Consumer
+4184,Sud,Corporate
+4185,Sud,Home Office
+4186,Sud,Corporate
+4187,Nord,Corporate
+4188,Isole,Home Office
+4189,Centro,Corporate
+4190,Nord,Home Office
+4191,Nord,Consumer
+4192,Sud,Corporate
+4193,Nord,Home Office
+4194,Isole,Home Office
+4195,Nord,Corporate
+4196,Centro,Corporate
+4197,Isole,Home Office
+4198,Centro,Consumer
+4199,Isole,Consumer
+4200,Sud,Home Office
+4201,Sud,Corporate
+4202,Nord,Home Office
+4203,Sud,Consumer
+4204,Nord,Consumer
+4205,Sud,Consumer
+4206,Centro,Consumer
+4207,Isole,Home Office
+4208,Centro,Consumer
+4209,Isole,Consumer
+4210,Sud,Corporate
+4211,Isole,Consumer
+4212,Sud,Corporate
+4213,Sud,Corporate
+4214,Nord,Consumer
+4215,Nord,Corporate
+4216,Sud,Corporate
+4217,Sud,Home Office
+4218,Sud,Corporate
+4219,Centro,Consumer
+4220,Isole,Corporate
+4221,Isole,Consumer
+4222,Sud,Consumer
+4223,Nord,Consumer
+4224,Nord,Home Office
+4225,Sud,Home Office
+4226,Centro,Consumer
+4227,Sud,Corporate
+4228,Centro,Corporate
+4229,Centro,Home Office
+4230,Sud,Consumer
+4231,Isole,Home Office
+4232,Nord,Corporate
+4233,Nord,Home Office
+4234,Sud,Consumer
+4235,Centro,Corporate
+4236,Nord,Home Office
+4237,Isole,Consumer
+4238,Centro,Home Office
+4239,Sud,Corporate
+4240,Isole,Corporate
+4241,Nord,Corporate
+4242,Nord,Corporate
+4243,Centro,Corporate
+4244,Nord,Corporate
+4245,Nord,Home Office
+4246,Sud,Home Office
+4247,Sud,Corporate
+4248,Isole,Corporate
+4249,Isole,Corporate
+4250,Centro,Consumer
+4251,Centro,Consumer
+4252,Centro,Corporate
+4253,Isole,Corporate
+4254,Sud,Corporate
+4255,Centro,Corporate
+4256,Centro,Corporate
+4257,Nord,Corporate
+4258,Sud,Consumer
+4259,Centro,Home Office
+4260,Nord,Home Office
+4261,Sud,Corporate
+4262,Isole,Corporate
+4263,Sud,Home Office
+4264,Sud,Home Office
+4265,Sud,Corporate
+4266,Centro,Home Office
+4267,Sud,Consumer
+4268,Sud,Corporate
+4269,Isole,Consumer
+4270,Nord,Consumer
+4271,Isole,Corporate
+4272,Nord,Corporate
+4273,Sud,Consumer
+4274,Sud,Home Office
+4275,Centro,Corporate
+4276,Centro,Consumer
+4277,Centro,Corporate
+4278,Nord,Consumer
+4279,Nord,Consumer
+4280,Sud,Home Office
+4281,Nord,Corporate
+4282,Isole,Consumer
+4283,Nord,Corporate
+4284,Centro,Home Office
+4285,Sud,Home Office
+4286,Isole,Corporate
+4287,Nord,Home Office
+4288,Nord,Consumer
+4289,Sud,Corporate
+4290,Sud,Corporate
+4291,Sud,Corporate
+4292,Nord,Consumer
+4293,Nord,Consumer
+4294,Sud,Home Office
+4295,Sud,Corporate
+4296,Centro,Consumer
+4297,Centro,Home Office
+4298,Sud,Home Office
+4299,Centro,Home Office
+4300,Sud,Corporate
+4301,Sud,Corporate
+4302,Isole,Corporate
+4303,Centro,Home Office
+4304,Centro,Home Office
+4305,Nord,Corporate
+4306,Nord,Consumer
+4307,Sud,Corporate
+4308,Sud,Home Office
+4309,Centro,Home Office
+4310,Nord,Home Office
+4311,Centro,Home Office
+4312,Nord,Home Office
+4313,Isole,Consumer
+4314,Nord,Corporate
+4315,Sud,Consumer
+4316,Centro,Consumer
+4317,Centro,Consumer
+4318,Sud,Corporate
+4319,Centro,Consumer
+4320,Nord,Corporate
+4321,Isole,Corporate
+4322,Isole,Consumer
+4323,Centro,Consumer
+4324,Isole,Corporate
+4325,Nord,Corporate
+4326,Centro,Home Office
+4327,Centro,Home Office
+4328,Centro,Consumer
+4329,Isole,Home Office
+4330,Sud,Home Office
+4331,Isole,Home Office
+4332,Sud,Consumer
+4333,Centro,Corporate
+4334,Centro,Corporate
+4335,Isole,Home Office
+4336,Centro,Home Office
+4337,Isole,Corporate
+4338,Sud,Consumer
+4339,Nord,Consumer
+4340,Isole,Consumer
+4341,Centro,Corporate
+4342,Isole,Consumer
+4343,Nord,Corporate
+4344,Sud,Corporate
+4345,Isole,Home Office
+4346,Nord,Corporate
+4347,Centro,Home Office
+4348,Isole,Consumer
+4349,Sud,Corporate
+4350,Isole,Home Office
+4351,Isole,Consumer
+4352,Centro,Corporate
+4353,Centro,Consumer
+4354,Sud,Corporate
+4355,Sud,Corporate
+4356,Isole,Home Office
+4357,Isole,Corporate
+4358,Isole,Consumer
+4359,Centro,Home Office
+4360,Nord,Corporate
+4361,Centro,Home Office
+4362,Nord,Home Office
+4363,Centro,Consumer
+4364,Sud,Corporate
+4365,Sud,Home Office
+4366,Isole,Corporate
+4367,Isole,Home Office
+4368,Nord,Consumer
+4369,Isole,Home Office
+4370,Sud,Corporate
+4371,Nord,Home Office
+4372,Sud,Corporate
+4373,Sud,Corporate
+4374,Centro,Home Office
+4375,Isole,Corporate
+4376,Sud,Consumer
+4377,Nord,Home Office
+4378,Nord,Home Office
+4379,Nord,Corporate
+4380,Isole,Consumer
+4381,Nord,Corporate
+4382,Sud,Home Office
+4383,Centro,Corporate
+4384,Isole,Home Office
+4385,Nord,Corporate
+4386,Centro,Consumer
+4387,Nord,Consumer
+4388,Centro,Home Office
+4389,Isole,Consumer
+4390,Centro,Corporate
+4391,Isole,Consumer
+4392,Sud,Consumer
+4393,Nord,Home Office
+4394,Centro,Home Office
+4395,Isole,Corporate
+4396,Nord,Consumer
+4397,Isole,Consumer
+4398,Nord,Home Office
+4399,Sud,Corporate
+4400,Isole,Consumer
+4401,Centro,Consumer
+4402,Centro,Corporate
+4403,Isole,Consumer
+4404,Sud,Corporate
+4405,Isole,Home Office
+4406,Isole,Consumer
+4407,Sud,Home Office
+4408,Sud,Home Office
+4409,Isole,Consumer
+4410,Sud,Consumer
+4411,Sud,Corporate
+4412,Centro,Home Office
+4413,Isole,Corporate
+4414,Centro,Consumer
+4415,Isole,Corporate
+4416,Centro,Corporate
+4417,Isole,Corporate
+4418,Sud,Corporate
+4419,Isole,Corporate
+4420,Sud,Consumer
+4421,Centro,Corporate
+4422,Isole,Home Office
+4423,Nord,Corporate
+4424,Nord,Home Office
+4425,Sud,Corporate
+4426,Centro,Home Office
+4427,Sud,Home Office
+4428,Centro,Consumer
+4429,Sud,Consumer
+4430,Nord,Consumer
+4431,Sud,Consumer
+4432,Isole,Corporate
+4433,Centro,Home Office
+4434,Sud,Consumer
+4435,Sud,Consumer
+4436,Nord,Home Office
+4437,Nord,Consumer
+4438,Sud,Consumer
+4439,Centro,Consumer
+4440,Sud,Corporate
+4441,Nord,Consumer
+4442,Nord,Consumer
+4443,Nord,Consumer
+4444,Sud,Home Office
+4445,Sud,Consumer
+4446,Centro,Home Office
+4447,Isole,Corporate
+4448,Sud,Consumer
+4449,Sud,Corporate
+4450,Sud,Consumer
+4451,Centro,Consumer
+4452,Nord,Corporate
+4453,Sud,Corporate
+4454,Nord,Home Office
+4455,Nord,Home Office
+4456,Sud,Home Office
+4457,Isole,Corporate
+4458,Isole,Corporate
+4459,Isole,Corporate
+4460,Sud,Home Office
+4461,Nord,Consumer
+4462,Nord,Home Office
+4463,Isole,Home Office
+4464,Nord,Corporate
+4465,Sud,Consumer
+4466,Isole,Home Office
+4467,Nord,Consumer
+4468,Sud,Corporate
+4469,Nord,Corporate
+4470,Sud,Home Office
+4471,Centro,Home Office
+4472,Isole,Corporate
+4473,Nord,Home Office
+4474,Sud,Corporate
+4475,Nord,Consumer
+4476,Centro,Corporate
+4477,Sud,Corporate
+4478,Centro,Corporate
+4479,Sud,Corporate
+4480,Sud,Consumer
+4481,Sud,Consumer
+4482,Centro,Corporate
+4483,Isole,Consumer
+4484,Centro,Home Office
+4485,Nord,Home Office
+4486,Sud,Corporate
+4487,Isole,Home Office
+4488,Centro,Consumer
+4489,Nord,Corporate
+4490,Isole,Home Office
+4491,Sud,Consumer
+4492,Centro,Corporate
+4493,Sud,Corporate
+4494,Centro,Corporate
+4495,Centro,Corporate
+4496,Sud,Corporate
+4497,Nord,Home Office
+4498,Nord,Consumer
+4499,Isole,Home Office
+4500,Centro,Home Office
+4501,Centro,Corporate
+4502,Isole,Corporate
+4503,Centro,Consumer
+4504,Sud,Home Office
+4505,Isole,Consumer
+4506,Sud,Consumer
+4507,Centro,Home Office
+4508,Sud,Corporate
+4509,Centro,Home Office
+4510,Sud,Corporate
+4511,Isole,Home Office
+4512,Isole,Corporate
+4513,Sud,Home Office
+4514,Isole,Corporate
+4515,Sud,Home Office
+4516,Centro,Corporate
+4517,Centro,Home Office
+4518,Centro,Corporate
+4519,Nord,Consumer
+4520,Nord,Corporate
+4521,Centro,Corporate
+4522,Isole,Corporate
+4523,Centro,Home Office
+4524,Sud,Home Office
+4525,Sud,Home Office
+4526,Nord,Corporate
+4527,Centro,Home Office
+4528,Isole,Corporate
+4529,Centro,Corporate
+4530,Sud,Home Office
+4531,Sud,Home Office
+4532,Sud,Home Office
+4533,Sud,Corporate
+4534,Centro,Corporate
+4535,Centro,Home Office
+4536,Sud,Home Office
+4537,Isole,Corporate
+4538,Sud,Home Office
+4539,Isole,Corporate
+4540,Sud,Corporate
+4541,Isole,Corporate
+4542,Nord,Home Office
+4543,Sud,Home Office
+4544,Nord,Consumer
+4545,Nord,Consumer
+4546,Nord,Home Office
+4547,Centro,Home Office
+4548,Sud,Home Office
+4549,Nord,Home Office
+4550,Isole,Home Office
+4551,Sud,Home Office
+4552,Centro,Consumer
+4553,Sud,Consumer
+4554,Nord,Corporate
+4555,Sud,Corporate
+4556,Isole,Consumer
+4557,Isole,Consumer
+4558,Centro,Corporate
+4559,Isole,Corporate
+4560,Sud,Corporate
+4561,Isole,Home Office
+4562,Nord,Home Office
+4563,Nord,Consumer
+4564,Sud,Consumer
+4565,Centro,Corporate
+4566,Sud,Consumer
+4567,Centro,Consumer
+4568,Isole,Corporate
+4569,Nord,Home Office
+4570,Sud,Home Office
+4571,Sud,Consumer
+4572,Centro,Home Office
+4573,Isole,Home Office
+4574,Isole,Consumer
+4575,Isole,Home Office
+4576,Sud,Corporate
+4577,Sud,Consumer
+4578,Isole,Home Office
+4579,Isole,Consumer
+4580,Centro,Consumer
+4581,Nord,Consumer
+4582,Isole,Corporate
+4583,Centro,Home Office
+4584,Sud,Consumer
+4585,Nord,Home Office
+4586,Sud,Consumer
+4587,Centro,Consumer
+4588,Centro,Corporate
+4589,Sud,Consumer
+4590,Nord,Home Office
+4591,Isole,Corporate
+4592,Sud,Home Office
+4593,Centro,Corporate
+4594,Centro,Consumer
+4595,Centro,Home Office
+4596,Isole,Home Office
+4597,Sud,Corporate
+4598,Centro,Corporate
+4599,Nord,Consumer
+4600,Nord,Consumer
+4601,Nord,Consumer
+4602,Centro,Corporate
+4603,Sud,Corporate
+4604,Nord,Consumer
+4605,Isole,Consumer
+4606,Sud,Corporate
+4607,Nord,Corporate
+4608,Sud,Corporate
+4609,Centro,Corporate
+4610,Centro,Home Office
+4611,Sud,Home Office
+4612,Nord,Corporate
+4613,Centro,Home Office
+4614,Isole,Corporate
+4615,Centro,Home Office
+4616,Isole,Corporate
+4617,Nord,Corporate
+4618,Centro,Consumer
+4619,Sud,Consumer
+4620,Sud,Consumer
+4621,Sud,Corporate
+4622,Nord,Consumer
+4623,Centro,Consumer
+4624,Nord,Consumer
+4625,Centro,Home Office
+4626,Nord,Home Office
+4627,Nord,Corporate
+4628,Nord,Home Office
+4629,Centro,Corporate
+4630,Centro,Consumer
+4631,Nord,Corporate
+4632,Isole,Consumer
+4633,Sud,Consumer
+4634,Sud,Corporate
+4635,Nord,Home Office
+4636,Nord,Home Office
+4637,Nord,Home Office
+4638,Isole,Home Office
+4639,Sud,Home Office
+4640,Sud,Corporate
+4641,Centro,Home Office
+4642,Centro,Consumer
+4643,Nord,Home Office
+4644,Nord,Home Office
+4645,Nord,Consumer
+4646,Sud,Home Office
+4647,Sud,Corporate
+4648,Nord,Corporate
+4649,Centro,Consumer
+4650,Nord,Corporate
+4651,Centro,Consumer
+4652,Isole,Corporate
+4653,Sud,Consumer
+4654,Nord,Consumer
+4655,Nord,Home Office
+4656,Isole,Consumer
+4657,Sud,Home Office
+4658,Isole,Corporate
+4659,Nord,Corporate
+4660,Nord,Home Office
+4661,Isole,Home Office
+4662,Sud,Corporate
+4663,Nord,Consumer
+4664,Isole,Consumer
+4665,Isole,Home Office
+4666,Centro,Corporate
+4667,Isole,Consumer
+4668,Sud,Home Office
+4669,Sud,Consumer
+4670,Sud,Consumer
+4671,Centro,Corporate
+4672,Isole,Home Office
+4673,Centro,Consumer
+4674,Centro,Corporate
+4675,Centro,Corporate
+4676,Centro,Consumer
+4677,Sud,Corporate
+4678,Nord,Home Office
+4679,Nord,Consumer
+4680,Sud,Corporate
+4681,Centro,Corporate
+4682,Isole,Consumer
+4683,Sud,Home Office
+4684,Nord,Consumer
+4685,Sud,Consumer
+4686,Isole,Corporate
+4687,Sud,Home Office
+4688,Nord,Home Office
+4689,Nord,Home Office
+4690,Nord,Corporate
+4691,Isole,Consumer
+4692,Nord,Home Office
+4693,Isole,Consumer
+4694,Sud,Corporate
+4695,Nord,Corporate
+4696,Centro,Corporate
+4697,Nord,Home Office
+4698,Sud,Corporate
+4699,Sud,Home Office
+4700,Isole,Corporate
+4701,Sud,Consumer
+4702,Nord,Corporate
+4703,Centro,Consumer
+4704,Sud,Consumer
+4705,Centro,Consumer
+4706,Centro,Consumer
+4707,Sud,Corporate
+4708,Isole,Home Office
+4709,Sud,Consumer
+4710,Sud,Consumer
+4711,Sud,Corporate
+4712,Nord,Consumer
+4713,Sud,Home Office
+4714,Isole,Consumer
+4715,Nord,Consumer
+4716,Nord,Home Office
+4717,Nord,Corporate
+4718,Nord,Home Office
+4719,Nord,Corporate
+4720,Sud,Corporate
+4721,Nord,Corporate
+4722,Nord,Consumer
+4723,Isole,Corporate
+4724,Nord,Consumer
+4725,Centro,Consumer
+4726,Nord,Consumer
+4727,Nord,Home Office
+4728,Isole,Consumer
+4729,Isole,Consumer
+4730,Nord,Consumer
+4731,Centro,Consumer
+4732,Sud,Home Office
+4733,Sud,Consumer
+4734,Sud,Home Office
+4735,Sud,Corporate
+4736,Centro,Corporate
+4737,Nord,Corporate
+4738,Sud,Corporate
+4739,Centro,Home Office
+4740,Isole,Home Office
+4741,Nord,Consumer
+4742,Centro,Home Office
+4743,Sud,Home Office
+4744,Nord,Consumer
+4745,Isole,Corporate
+4746,Isole,Consumer
+4747,Sud,Corporate
+4748,Sud,Corporate
+4749,Sud,Consumer
+4750,Nord,Home Office
+4751,Centro,Corporate
+4752,Sud,Consumer
+4753,Sud,Home Office
+4754,Centro,Home Office
+4755,Nord,Corporate
+4756,Nord,Home Office
+4757,Centro,Consumer
+4758,Isole,Corporate
+4759,Isole,Corporate
+4760,Isole,Corporate
+4761,Sud,Corporate
+4762,Sud,Consumer
+4763,Centro,Home Office
+4764,Sud,Home Office
+4765,Isole,Home Office
+4766,Centro,Home Office
+4767,Centro,Home Office
+4768,Nord,Home Office
+4769,Centro,Home Office
+4770,Centro,Corporate
+4771,Isole,Consumer
+4772,Isole,Corporate
+4773,Nord,Corporate
+4774,Nord,Consumer
+4775,Sud,Corporate
+4776,Nord,Consumer
+4777,Centro,Consumer
+4778,Nord,Corporate
+4779,Nord,Corporate
+4780,Centro,Consumer
+4781,Centro,Consumer
+4782,Sud,Home Office
+4783,Centro,Corporate
+4784,Centro,Corporate
+4785,Nord,Home Office
+4786,Centro,Corporate
+4787,Nord,Home Office
+4788,Sud,Consumer
+4789,Nord,Consumer
+4790,Sud,Home Office
+4791,Centro,Home Office
+4792,Centro,Consumer
+4793,Nord,Corporate
+4794,Isole,Corporate
+4795,Nord,Home Office
+4796,Centro,Consumer
+4797,Sud,Corporate
+4798,Sud,Corporate
+4799,Sud,Corporate
+4800,Nord,Consumer
+4801,Centro,Corporate
+4802,Nord,Home Office
+4803,Centro,Home Office
+4804,Nord,Home Office
+4805,Isole,Consumer
+4806,Centro,Home Office
+4807,Nord,Consumer
+4808,Centro,Consumer
+4809,Centro,Consumer
+4810,Isole,Corporate
+4811,Sud,Home Office
+4812,Isole,Home Office
+4813,Nord,Consumer
+4814,Sud,Corporate
+4815,Centro,Consumer
+4816,Isole,Home Office
+4817,Nord,Corporate
+4818,Sud,Consumer
+4819,Centro,Corporate
+4820,Nord,Corporate
+4821,Isole,Consumer
+4822,Isole,Home Office
+4823,Nord,Home Office
+4824,Isole,Corporate
+4825,Sud,Consumer
+4826,Centro,Consumer
+4827,Centro,Consumer
+4828,Centro,Corporate
+4829,Centro,Home Office
+4830,Centro,Home Office
+4831,Nord,Consumer
+4832,Isole,Corporate
+4833,Centro,Corporate
+4834,Isole,Consumer
+4835,Centro,Consumer
+4836,Isole,Consumer
+4837,Isole,Home Office
+4838,Nord,Consumer
+4839,Centro,Corporate
+4840,Sud,Corporate
+4841,Isole,Home Office
+4842,Nord,Corporate
+4843,Sud,Consumer
+4844,Sud,Corporate
+4845,Centro,Home Office
+4846,Nord,Home Office
+4847,Sud,Corporate
+4848,Sud,Corporate
+4849,Sud,Corporate
+4850,Centro,Home Office
+4851,Isole,Consumer
+4852,Centro,Corporate
+4853,Nord,Consumer
+4854,Centro,Consumer
+4855,Isole,Corporate
+4856,Isole,Corporate
+4857,Isole,Corporate
+4858,Centro,Home Office
+4859,Isole,Corporate
+4860,Nord,Home Office
+4861,Sud,Corporate
+4862,Sud,Home Office
+4863,Nord,Home Office
+4864,Isole,Consumer
+4865,Sud,Home Office
+4866,Sud,Consumer
+4867,Centro,Home Office
+4868,Nord,Consumer
+4869,Centro,Corporate
+4870,Isole,Consumer
+4871,Centro,Corporate
+4872,Isole,Corporate
+4873,Nord,Corporate
+4874,Centro,Corporate
+4875,Isole,Consumer
+4876,Isole,Corporate
+4877,Sud,Corporate
+4878,Centro,Corporate
+4879,Isole,Home Office
+4880,Sud,Corporate
+4881,Centro,Home Office
+4882,Nord,Home Office
+4883,Sud,Home Office
+4884,Isole,Home Office
+4885,Isole,Consumer
+4886,Sud,Home Office
+4887,Isole,Corporate
+4888,Centro,Consumer
+4889,Isole,Home Office
+4890,Nord,Home Office
+4891,Isole,Home Office
+4892,Isole,Consumer
+4893,Isole,Consumer
+4894,Nord,Corporate
+4895,Nord,Consumer
+4896,Nord,Home Office
+4897,Centro,Consumer
+4898,Nord,Consumer
+4899,Centro,Corporate
+4900,Sud,Consumer
+4901,Centro,Consumer
+4902,Centro,Home Office
+4903,Sud,Consumer
+4904,Sud,Consumer
+4905,Sud,Corporate
+4906,Isole,Consumer
+4907,Centro,Consumer
+4908,Sud,Consumer
+4909,Nord,Corporate
+4910,Isole,Consumer
+4911,Sud,Corporate
+4912,Sud,Consumer
+4913,Isole,Consumer
+4914,Centro,Home Office
+4915,Isole,Consumer
+4916,Sud,Consumer
+4917,Isole,Consumer
+4918,Nord,Consumer
+4919,Isole,Corporate
+4920,Nord,Home Office
+4921,Sud,Corporate
+4922,Isole,Home Office
+4923,Sud,Corporate
+4924,Isole,Home Office
+4925,Centro,Corporate
+4926,Nord,Home Office
+4927,Isole,Corporate
+4928,Centro,Home Office
+4929,Sud,Corporate
+4930,Isole,Consumer
+4931,Isole,Consumer
+4932,Isole,Corporate
+4933,Centro,Consumer
+4934,Isole,Home Office
+4935,Centro,Home Office
+4936,Nord,Corporate
+4937,Centro,Corporate
+4938,Isole,Home Office
+4939,Centro,Corporate
+4940,Centro,Consumer
+4941,Sud,Corporate
+4942,Centro,Corporate
+4943,Isole,Consumer
+4944,Centro,Corporate
+4945,Centro,Corporate
+4946,Centro,Consumer
+4947,Nord,Corporate
+4948,Nord,Consumer
+4949,Centro,Consumer
+4950,Nord,Corporate
+4951,Nord,Home Office
+4952,Centro,Consumer
+4953,Isole,Corporate
+4954,Sud,Consumer
+4955,Sud,Home Office
+4956,Isole,Consumer
+4957,Centro,Corporate
+4958,Centro,Consumer
+4959,Nord,Corporate
+4960,Isole,Consumer
+4961,Centro,Corporate
+4962,Centro,Corporate
+4963,Isole,Home Office
+4964,Nord,Corporate
+4965,Nord,Home Office
+4966,Centro,Home Office
+4967,Centro,Home Office
+4968,Nord,Consumer
+4969,Sud,Corporate
+4970,Nord,Consumer
+4971,Isole,Consumer
+4972,Isole,Home Office
+4973,Centro,Corporate
+4974,Nord,Home Office
+4975,Isole,Consumer
+4976,Sud,Home Office
+4977,Centro,Corporate
+4978,Sud,Consumer
+4979,Nord,Corporate
+4980,Sud,Corporate
+4981,Sud,Corporate
+4982,Isole,Home Office
+4983,Isole,Consumer
+4984,Nord,Home Office
+4985,Centro,Home Office
+4986,Isole,Consumer
+4987,Centro,Corporate
+4988,Isole,Corporate
+4989,Sud,Consumer
+4990,Nord,Home Office
+4991,Nord,Consumer
+4992,Sud,Home Office
+4993,Centro,Corporate
+4994,Isole,Consumer
+4995,Nord,Corporate
+4996,Sud,Consumer
+4997,Centro,Consumer
+4998,Centro,Home Office
+4999,Isole,Corporate
+5000,Nord,Corporate
